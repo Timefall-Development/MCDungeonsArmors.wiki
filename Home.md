@@ -15,6 +15,8 @@ Cowardice - When at full health, you receive the Strength effect. The level of t
 
 Deflect - When you are shot with an arrow, there is a chance that arrow will do half damage and could be flung away from you. The chance increases with the level of the enchantment to a max of 60%.
 
+Fire Trail - A trail of fire follows the player.
+
 
 Food Reserves - When drinking an Instant Health potion, you receive some form of food. The amount of food depends on the level of the enchantment.
 
