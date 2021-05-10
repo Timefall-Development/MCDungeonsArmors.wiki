@@ -1,6 +1,6 @@
 Below are the armour set bonuses that are added.
 
-|       Effect        |      Armour Set      |
+|     **Effect**      |    **Armour Set**    |
 |:-------------------:|:--------------------:|
 | Fire Resistance     | Living Vines Armour  |
 | ------------------- | Sprout Armour        |
