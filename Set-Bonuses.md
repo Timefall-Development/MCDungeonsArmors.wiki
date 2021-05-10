@@ -1,0 +1,19 @@
+Below are the armour set bonuses that are added.
+
+|       Effect        |      Armour Set      |
+|:-------------------:|:--------------------:|
+| Fire Resistance     | Living Vines Armour  |
+| ------------------- | Sprout Armour        |
+| Fluid Freezing      | Frost Armour         |
+| Haste               | Spelunker's Armour   |
+| ------------------- | Highland Armour      |
+| Hero of the Village | Gilded Glory         |
+| ------------------- | Hero's Armour        |
+| Hunger              | Hungry Horror        |
+| Invisibility        | Thief's Armour       |
+| Luck                | Opulent Armour       |
+| No Fall Damage      | Shadow Walker Armour |
+| Piglin Fooling      | Golden Piglin Armour |
+| Spider Climbing     | Spider Armour        |
+| Sprinting           | Shadow Walker Armour |
+| Withered            | Wither Armour        |
