@@ -5,8 +5,8 @@ Below are the armour set bonuses that are added.
 | Fire Resistance     | Living Vines Armour  |
 | ------------------- | Sprout Armour        |
 | Fluid Freezing      | Frost Armour         |
-| Haste               | Spelunker's Armour   |
-| ------------------- | Highland Armour      |
+| Haste               | Spelunker's Armour*  |
+| ------------------- | Highland Armour**    |
 | Hero of the Village | Gilded Glory         |
 | ------------------- | Hero's Armour        |
 | Hunger              | Hungry Horror        |
@@ -17,3 +17,6 @@ Below are the armour set bonuses that are added.
 | Spider Climbing     | Spider Armour        |
 | Sprinting           | Shadow Walker Armour |
 | Withered            | Wither Armour        |
+
+* Deep under ground
+** High up in mountains
