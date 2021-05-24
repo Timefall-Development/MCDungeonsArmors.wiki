@@ -19,4 +19,5 @@ Below are the armour set bonuses that are added.
 | Withered            | Wither Armour        |
 
 * Deep under ground
+
 ** High up in mountains
