@@ -9,7 +9,7 @@ Below are the armour set bonuses that are added.
 | ------------------- | Highland Armour***   |
 | Hero of the Village | Gilded Glory         |
 | ------------------- | Hero's Armour        |
-| Hunger              | Hungry Horror        |
+| Hunger              | Hungry Horror****    |
 | Invisibility        | Thief's Armour       |
 | Luck                | Opulent Armour       |
 | No Fall Damage      | Shadow Walker Armour |
@@ -21,3 +21,5 @@ Below are the armour set bonuses that are added.
 ** Deep under ground
 
 *** High up in mountains
+
+**** The Hungry Horror has 18 Armour, 8 Armour Toughness, +20% Attack Damage, +25% Attack Speed for the full set
