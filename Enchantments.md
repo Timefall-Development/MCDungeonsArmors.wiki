@@ -12,6 +12,8 @@ Chilling - Slows and applies mining fatigue to attacker for 1 second. The level 
 Cowardice - When at full health, you receive the Strength effect. The level of the Strength effect depends on the level of the enchantment.
 
 
+Death Barter - When you die, you can pay your way out of death with Emeralds. I = 150, II = 75, III = 50
+
 Deflect - When you are shot with an arrow, there is a chance that arrow will do half damage and could be flung away from you. The chance increases with the level of the enchantment to a max of 60%.
 
 
