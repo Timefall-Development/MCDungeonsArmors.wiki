@@ -26,7 +26,7 @@ Fire Trail - A trail of fire follows the player.
 Food Reserves - When drinking an Instant Health potion, you receive some form of food. The amount of food depends on the level of the enchantment.
 
 
-Frenzied - When your health drops below 50%, you gain the Hast effect. The level of haste depends on the level of the enchantment.
+Frenzied - When your health drops below 50%, you gain the Haste effect. The level of haste depends on the level of the enchantment.
 
 
 Heal Allies - Allies (villagers, pets, golems, and other players) are healed when taking damage.
