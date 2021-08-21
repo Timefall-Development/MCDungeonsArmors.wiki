@@ -3,14 +3,17 @@ Below are the armour set bonuses that are added.
 |     **Effect**      |    **Armour Set**    |
 |:-------------------:|:--------------------:|
 | Fire Resistance     | Living Vines Armour  |
-| ------------------- | Sprout Armour        |
+| Fire Resistance     | Sprout Armour        |
 | Fluid Freezing      | Frost Armour         |
+| Freezing Damage     | Frost Bite Armour    |
 | Haste               | Spelunker's Armour** |
-| ------------------- | Highland Armour***   |
+| Haste               | Highland Armour***   |
 | Hero of the Village | Gilded Glory         |
-| ------------------- | Hero's Armour        |
+| Hero of the Village | Hero's Armour        |
 | Hunger              | Hungry Horror****    |
 | Invisibility        | Thief's Armour       |
+| Teleportation       | Teleportation Robes  |
+| Teleportation       | Unstable Robes       |
 | Titan's Shroud***** | Titan's Shroud Armour|
 | Leader of the Pack †| Black Wolf Armour    |
 | Luck                | Opulent Armour       |
