@@ -12,10 +12,10 @@ Below are the armour set bonuses that are added.
 | Hero of the Village | Hero's Armour        |
 | Hunger              | Hungry Horror****    |
 | Invisibility        | Thief's Armour       |
-| Teleportation ††    | Teleportation Robes  |
-| Teleportation ††    | Unstable Robes       |
+| Teleportation †     | Teleportation Robes  |
+| Teleportation †     | Unstable Robes       |
 | Titan's Shroud***** | Titan's Shroud Armour|
-| Leader of the Pack †| Black Wolf Armour    |
+| Leader of the Pack††| Black Wolf Armour    |
 | Levitation Immunity | Sturdy Shulker Armour|
 | Luck                | Opulent Armour       |
 | No Fall Damage      | Shadow Walker Armour |
@@ -33,6 +33,6 @@ Below are the armour set bonuses that are added.
 
 ***** Inflicts a random negative status effect to the target
 
-† Increases the damage done by your tamed wolves
+† Hold Sneak and press Jump to activate
 
-†† Hold Sneak and press Jump to activate
+†† Increases the damage done by your tamed wolves
