@@ -15,7 +15,7 @@ Below are the armour set bonuses that are added.
 | Teleportation †     | Teleportation Robes  |
 | Teleportation †     | Unstable Robes       |
 | Titan's Shroud***** | Titan's Shroud Armour|
-| Leader of the Pack††| Black Wolf Armour    |
+| Leader of the Pack ††| Black Wolf Armour    |
 | Levitation Immunity | Sturdy Shulker Armour|
 | Luck                | Opulent Armour       |
 | No Fall Damage      | Shadow Walker Armour |
