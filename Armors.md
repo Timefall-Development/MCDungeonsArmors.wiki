@@ -1,1 +1,1 @@
-[Battle Robe](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-&-Recipes/#1-this-is-my-header) -> Splendid Robe
+[Battle Robe](Armor-Stats-&-Recipes/#1-this-is-my-header) -> Splendid Robe
