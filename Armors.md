@@ -46,7 +46,7 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 [Ghostly Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#GhostlyArmor "Link to Ghostly Armor Stats and Recipe")
 (![Ghost Kindler Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/ghost_kindler_helmet.png?raw=true)
 [Ghost Kindler](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#GhostKindler "Link to Ghost Kindler Stats and Recipe") )
-* ![Goat Gear Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/goat_gear_helmet.png?raw=true)
+* ![Goat Gear Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/goat_gear_chestplate.png?raw=true)
 [Goat Gear](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#GoatGear "Link to Goat Gear Stats and Recipe")
 * ![Grim Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/grim_armor_helmet.png?raw=true)
 [Grim Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#GrimArmor "Link to Grim Armor Stats and Recipe")
