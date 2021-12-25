@@ -1,5 +1,3 @@
-# Armor Stats and Recipes
-
 Information similar to what you would find in [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items "Link to Roughly Enough Items Mod").
 
 To return to the **Armors** page, click [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armors "Link to Armors Page of this Wiki").
