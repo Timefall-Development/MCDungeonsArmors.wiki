@@ -1,7 +1,9 @@
 Welcome to the MCDungeonsArmors wiki!
 
-This mess is a placeholder for what will become a proper wiki; but I wanted to make sure that the information is available.
+This wiki is being built as you read this! It would be a great help if you point out any errors that you see if you discover any. Additionally, if you have any suggestions, we'd be happy to hear them!
 
-Check out enchantments [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Enchantments).
+This wiki will maintain the current information of the latest update available. If you notice any outdated or innaccurate information, please let us know on the [discord](https://discord.gg/EHrWY5ZTYQ "Link to join the Chronos_Sacaria's Mods Discord").
 
-Check out set bonuses [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses).
+Check out the enchantments added [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Enchantments).
+
+Check out the armors added [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armors).
