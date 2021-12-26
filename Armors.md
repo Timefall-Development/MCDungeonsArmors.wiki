@@ -2,7 +2,7 @@ Click the name of an armor set to be brought to the Stats and Recipe information
 
 ---
 
-Find **Set Bonuses** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses "Link to Armor Set Bonuses Page") and **Stats and Recipes** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes "Link to Armor Stats and Recipes Page").
+Find **Stats and Recipes** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes "Link to Armor Stats and Recipes Page") and **Set Bonuses** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses "Link to Armor Set Bonuses Page").
 
 To return to the **Home** page, click [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki "Link to Home Page of this Wiki").
 
@@ -63,7 +63,9 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 (![Archer's Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/archers_chestplate.png?raw=true)
 [Archer's Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#ArchersArmor "Link to Archer's Armor Stats and Recipe") )
 * ![Living Vines Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/living_vines_armor_chestplate.png?raw=true)
-[Living Vines Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#LivingVinesArmor "Link to Living Vines Armor Stats and Recipe")
+[Living Vines Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#LivingVinesArmor "Link to Living Vines Armor Stats and Recipe") , 
+![Sprout Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/sprout_armor_helmet.png?raw=true)
+[Sprout Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SproutArmor "Link to Sprout Armor Stats and Recipe")
 * ![Mercenary Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/mercenary_armor_chestplate.png?raw=true)
 [Mercenary Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#MercenaryArmor "Link to Mercenary Armor Stats and Recipe")
 (![Renegade Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/renegade_armor_chestplate.png?raw=true)
@@ -125,8 +127,6 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 [Spelunker Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SpelunkerArmor "Link to Spelunker Armor Stats and Recipe")
 (![Cave Crawler Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/cave_crawler_helmet.png?raw=true)
 [Cave Crawler](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#FoxArmor "Link to Cave Crawler Stats and Recipe") )
-* ![Sprout Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/sprout_armor_helmet.png?raw=true)
-[Sprout Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SproutArmor "Link to Sprout Armor Stats and Recipe")
 * ![Squid Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/squid_armor_helmet.png?raw=true)
 [Squid Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SquidArmor "Link to Squid Armor Stats and Recipe")
 (![Glow Squid Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/glow_squid_armor_helmet.png?raw=true)
