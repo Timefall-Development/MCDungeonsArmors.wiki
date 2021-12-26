@@ -31,7 +31,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="BeehiveArmor">Beehive Armor</h2>
+<h2 id="BeenestArmor">Beenest Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -45,15 +45,15 @@ AD := Attack Damage
 
 ---
 
-<h2 id="BeenestArmor">Beenest Armor</h2>
+<h2 id="BeehiveArmor">Beehive Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
 | Helmet               | 2 (0)                | +3.75% AD            |
-| Chestplate           | 5 (0)                | +3.75% AD            |
-| Leggings             | 4 (0)                | +3.75% AD            |
+| Chestplate           | 6 (0)                | +3.75% AD            |
+| Leggings             | 5 (0)                | +3.75% AD            |
 | Boots                | 2 (0)                | +3.75% AD            |
-| Total                | 13 (0)               | +15% AD              |
+| Total                | 15 (0)               | +15% AD              |
 
 AD := Attack Damage
 
