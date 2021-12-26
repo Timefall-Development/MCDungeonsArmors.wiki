@@ -395,6 +395,18 @@ AD := Attack Damage
 
 ---
 
+<h2 id="SproutArmor">Sprout Armor</h2>
+
+|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
+|:--------------------:|:--------------------:|:--------------------:|
+| Helmet               | 2 (0)                | None                 |
+| Chestplate           | 3 (0)                | None                 |
+| Leggings             | 2 (0)                | None                 |
+| Boots                | 2 (0)                | None                 |
+| Total                | 9 (0)                | None                 |
+
+---
+
 <h2 id="MercenaryArmor">MercenaryArmor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
@@ -788,18 +800,6 @@ KR := Knockback Resistance
 | Total                | 15 (0)               | +10% Spd             |
 
 Spd := Speed (Movement)
-
----
-
-<h2 id="SproutArmor">Sprout Armor</h2>
-
-|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
-|:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 2 (0)                | None                 |
-| Chestplate           | 3 (0)                | None                 |
-| Leggings             | 2 (0)                | None                 |
-| Boots                | 2 (0)                | None                 |
-| Total                | 9 (0)                | None                 |
 
 ---
 
