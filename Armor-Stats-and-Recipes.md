@@ -2469,7 +2469,7 @@ Spd := Speed (Movement)
 
 ---
 
-<a name="SquidArmor">Squid Armor</a>
+<h2 id="SquidArmor">Squid Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
