@@ -270,7 +270,7 @@ int i = this.computeFallDamage(fallDistance, damageMultiplier);
 
 ---
 
-<h2 id="FrostBiteArmorBonus">Frost Bite</h2>
+<h2 id="FrostBiteBonus">Frost Bite</h2>
 
 
 ### Slow Falling
