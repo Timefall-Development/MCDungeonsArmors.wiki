@@ -69,15 +69,20 @@ AD := Attack Damage
 
 ![Splendid Robe Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/SplendedRobes/SplendedRobe.png?raw=true)
 <details>
-<summary></summary>
+<summary>Splendid Pants Recipe Item List</summary>
 <ul>
+  <li>Battle Pants x1</li>
+  <li>Upgrade Core - Magicked x1</li>
 </ul>
 </details>
 
 ![Splendid Pants Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/SplendedRobes/SplendidPants.png?raw=true)
 <details>
-<summary></summary>
+<summary>Splendid Robe Set Recipe Item List</summary>
 <ul>
+  <li>Battle Robe x1</li>
+  <li>Battle Pants x1</li>
+  <li>Upgrade Core - Magicked x2</li>
 </ul>
 </details>
 
@@ -96,36 +101,46 @@ AD := Attack Damage
 AD := Attack Damage
 
 <details>
-<summary></summary>
+<summary>Beenest Helmet Recipe Item List</summary>
 <ul>
+  <li>Honey Block x5</li>
+  <li>Bee Nest x1</li>
 </ul>
 </details>
 
 ![Beenest Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BeenestArmor/BeenestHelmet.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beenest Chestplate Recipe Item List</summary>
 <ul>
+  <li>Honey Block x7</li>
+  <li>Bee Nest x1</li>
 </ul>
 </details>
 
 ![Beenest Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BeenestArmor/BeenestChestplate.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beenest Leggings Recipe Item List</summary>
 <ul>
+  <li>Honey Block x7</li>
+  <li>Bee Nest x1</li>
 </ul>
 </details>
 
 ![Beenest Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BeenestArmor/BeenestLeggings.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beenest Tasset Recipe Item List</summary>
 <ul>
+  <li>Honey Block x4</li>
+  <li>Bee Nest x1</li>
 </ul>
 </details>
 
 ![Beenest Tasset Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BeenestArmor/BeenestTasset.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beenest Armor Set Recipe Item List</summary>
 <ul>
+  <li>Honey Block x23</li>
+  <li>Bee Nest x4</li>
 </ul>
 </details>
 
@@ -209,6 +224,8 @@ No Recipe
 AD := Attack Damage
 
 AS := Attack Speed
+
+Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#HerosArmorBonus "Link to Hero's Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -303,6 +320,7 @@ AS := Attack Speed
 | Boots                | 2 (0)                | None                 |
 | Total                | 15 (0)               | None                 |
 
+Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#RuggedClimbingGearBonus "Link to Rugged Climbing Gear Set Bonus Description")
 <details>
 <summary></summary>
 <ul>
@@ -368,6 +386,8 @@ No Recipe
 AD := Attack Damage
 
 AS := Attack Speed
+
+Set Bonus: [Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#TitansShroudBonus "Link to Titan's Shroud Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -467,6 +487,8 @@ AS := Attack Speed
 
 AS := Attack Speed
 
+Set Bonus: [Luck](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#OpulentArmorBonus "Link to Opulent Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -515,6 +537,8 @@ AS := Attack Speed
 
 AS := Attack Speed
 
+Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GildedGloryBonus "Link to Gilded Glory Set Bonus Description")
+
 No Recipe
 
 ---
@@ -542,6 +566,8 @@ No Recipe
 | Leggings             | 4 (0)                | None                 |
 | Boots                | 3 (0)                | None                 |
 | Total                | 15 (0)               | None                 |
+
+Set Bonus: [Troubadour's Charisma](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#TroubadourBonus "Link to Troubadour Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -810,6 +836,8 @@ AD := Attack Damage
 
 KR := Knockback Resistance
 
+Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GoatGearBonus "Link to Goat Gear Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -906,6 +934,8 @@ AD := Attack Damage
 
 AD := Attack Damage
 
+Set Bonus: [Withered](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#WitherArmorBonus "Link to Wither Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -953,6 +983,8 @@ AD := Attack Damage
 | Total                | 18 (0)               | +15% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GourdianArmorBonus "Link to Gourdian Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -1164,6 +1196,8 @@ AD := Attack Damage
 | Boots                | 2 (0)                | None                 |
 | Total                | 9 (0)                | None                 |
 
+Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#LivingVinesArmorBonus "Link to Living Vines Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -1210,6 +1244,8 @@ AD := Attack Damage
 | Leggings             | 2 (0)                | None                 |
 | Boots                | 2 (0)                | None                 |
 | Total                | 9 (0)                | None                 |
+
+Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SproutArmorBonus "Link to Sprout Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -1356,6 +1392,8 @@ AD := Attack Damage
 AD := Attack Damage
 
 Spd := Speed (Movement)
+
+Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#HungryHorrorBonus "Link to Hungry Horror Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -1540,6 +1578,8 @@ AS := Attack Speed
 
 Spd := Speed (Movement)
 
+Set Bonus: [Sprinting, No Fall Damage](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#ShadowWalkerBonus "Link to Shadow Walker Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -1589,6 +1629,8 @@ Spd := Speed (Movement)
 
 Spd := Speed (Movement)
 
+Set Bonus: [Slow Falling](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#PhantomArmorBonus "Link to Phantom Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -1637,6 +1679,8 @@ Spd := Speed (Movement)
 | Total                | 18 (0)               | +30% Spd             |
 
 Spd := Speed (Movement)
+
+Set Bonus: [Slow Falling, Frost Bite](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#FrostBiteBonus "Link to Frost Bite Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -1730,6 +1774,8 @@ Spd := Speed (Movement)
 | Leggings             | 5 (0)                | None                 |
 | Boots                | 2 (0)                | None                 |
 | Total                | 15 (0)               | None                 |
+
+Set Bonus: [Piglin Fooling](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GoldenPiglinArmorBonus "Link to Golden Piglin Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -1880,6 +1926,8 @@ Spd := Speed (Movement)
 AD := Attack Damage
 
 Spd := Speed (Movement)
+
+Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#CauldronArmorBonus "Link to Cauldron Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -2060,6 +2108,8 @@ AD := Attack Damage
 
 AD := Attack Damage
 
+Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#HighlandArmorBonus "Link to Highland Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2154,6 +2204,8 @@ AD := Attack Damage
 
 KR := Knockback Resistance
 
+Set Bonus: [Levitation Immunity, Shulker Bullets](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SturdyShulkerArmorBonus "Link to Sturdy Shulker Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2200,6 +2252,8 @@ KR := Knockback Resistance
 | Boots                | 3 (2)                | None                 |
 | Total                | 18 (8)               | None                 |
 
+Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SnowArmorBonus "Link to Snow Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2245,6 +2299,8 @@ KR := Knockback Resistance
 | Leggings             | 5 (2)                | None                 |
 | Boots                | 3 (2)                | None                 |
 | Total                | 18 (8)               | None                 |
+
+Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#FrostArmorBonus "Link to Frost Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -2433,6 +2489,8 @@ KR := Knockback Resistance
 
 Spd := Speed (Movement)
 
+Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#CaveCrawlerBonus "Link to Cave Crawler Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2525,6 +2583,8 @@ Spd := Speed (Movement)
 | Boots                | 2 (0)                | None                 |
 | Total                | 14 (0)               | None                 |
 
+Set Bonus: [Water Breathing](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GlowSquidArmorBonus "Link to Glow Squid Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2571,6 +2631,8 @@ Spd := Speed (Movement)
 | Boots                | 2 (0)                | None                 |
 | Total                | 11 (0)               | None                 |
 
+Set Bonus: [Enderman-like Teleportation](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#TeleportationRobeBonus "Link to Teleportation Robe Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2616,6 +2678,8 @@ Spd := Speed (Movement)
 | Leggings             | 4 (0)                | None                 |
 | Boots                | 3 (0)                | None                 |
 | Total                | 15 (0)               | None                 |
+
+Set Bonus: [Controlled Teleportation, Enderman-like Teleportation](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#UnstableRobeBonus "Link to Unstable Robe Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -2664,6 +2728,8 @@ Spd := Speed (Movement)
 | Boots                | 2 (0)                | None                 |
 | Total                | 13 (0)               | None                 |
 
+Set Bonus: [Invisibility](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#ThiefArmorBonus "Link to Thief Armor Set Bonus Description")
+
 <details>
 <summary></summary>
 <ul>
@@ -2711,6 +2777,8 @@ Spd := Speed (Movement)
 | Total                | 13 (0)               | +15% AS              |
 
 AS := Attack Speed
+
+Set Bonus: [Wall Climbing, Cobweb Walking](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SpiderArmorBonus "Link to Spider Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -2804,6 +2872,8 @@ AS := Attack Speed
 | Leggings             | 5 (0)                | None                 |
 | Boots                | 3 (0)                | None                 |
 | Total                | 18 (0)               | None                 |
+
+Set Bonus: [Nimble Turtle Resilience](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#NimbleTurtleArmorBonus "Link to Nimble Turtle Armor Set Bonus Description")
 
 <details>
 <summary></summary>
@@ -2905,6 +2975,8 @@ AS := Attack Speed
 AD := Attack Damage
 
 AS := Attack Speed
+
+Set Bonus: [Leader of the Pack](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#BlackWolfArmorBonus "Link to Black Wolf Armor Set Bonus Description")
 
 <details>
 <summary></summary>
