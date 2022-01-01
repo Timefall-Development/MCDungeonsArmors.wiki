@@ -15,7 +15,7 @@
 | Gourdian Armor             | Gourdian's Hatred                          |
 | Living Vines Armor         | Fire Resistance                            |
 | Sprout Armor               | Fire Resistance                            |
-| Hungry Horror              | Hunger                                     |
+| Hungry Horror              | Hunger , Hunger Pains                      |
 | Shadow Walker              | Sprinting , No Fall Damage                 |
 | Phantom Armor              | Slow Falling                               |
 | Frost Bite                 | Slow Falling, Frost Bite                   |
@@ -23,6 +23,7 @@
 | Cauldron Armor             | Cauldron's Overflow                        |
 | Highland Armor             | Haste                                      |
 | Sturdy Shulker Armor       | Levitation Immunity , Shulker Bullets      |
+| Snow Armor                 | Lightfooted                                |
 | Frost Armor                | Fluid Freezing                             |
 | Cave Crawler               | Haste                                      |
 | Glow Squid Armor           | Water Breathing                            |
@@ -201,9 +202,41 @@ StatusEffectInstance strength = new StatusEffectInstance(StatusEffects.STRENGTH,
 
   ### Hunger
 
-  * Gain the "Hunger" status effect. The status effect functions identically to vanilla Minecraft.
+  * Gain the "Hunger II" status effect. The status effect functions identically to vanilla Minecraft.
   * This is a negative status effect.
   * The hunger bar will appear green while the status is active.
+
+  ### Hunger Pains
+
+  * Recieves Strength depending on level of hunger.
+    * When between 6 and 9 full food bars, gain the "Strength I" status effect.
+    * When between 3 and 6 full food bars, gain the "Strength II" status effect.
+    * When between 0 and 3 full food bars, gain the "Strength III" status effect.
+    * All of these strength effects function identically to vanilla Minecraft and do not stack with other sources that give the strength effect.
+  * When the wearer is under 3 full food bars (including at 3), the wearer will take .5 starvation damage every 1.5 seconds.
+  * When at 0 hunger, the damage from the aforementioned effect will stack with normal starvation.
+
+```Java
+if(foodLevel <= 18){
+  if (foodLevel > 12){
+    //apply Strength 1
+    StatusEffectInstance snacky = new StatusEffectInstance(StatusEffects.STRENGTH, 42, 0, false, true);
+    playerEntity.addStatusEffect(snacky);
+  } else if (foodLevel > 6){
+    //apply Strength 2
+    StatusEffectInstance tummyGrumbles = new StatusEffectInstance(StatusEffects.STRENGTH, 42, 1, false, true);
+    playerEntity.removeStatusEffect(StatusEffects.STRENGTH);
+    playerEntity.addStatusEffect(tummyGrumbles);
+  } else if (foodLevel <= 6){
+    //Sooner Starvation
+    playerEntity.damage(DamageSource.STARVE, 0.5f);
+    //apply Strength 3
+    StatusEffectInstance hungerPain = new StatusEffectInstance(StatusEffects.STRENGTH, 42, 2, false, true);
+    playerEntity.removeStatusEffect(StatusEffects.STRENGTH);
+    playerEntity.addStatusEffect(hungerPain);
+  }
+}
+```
 
 ---
 
@@ -362,6 +395,21 @@ ShulkerBulletEntity shulkerBulletEntity =
     setProjectileTowards(shulkerBulletEntity, d, e, g, 0);
 
     user.world.spawnEntity(shulkerBulletEntity);
+```
+---
+
+<h2 id=SnowArmorBonus">Snow Armor</h2>
+
+  ### Lightfooted
+
+  * Can walk on top of powdered snow without falling into it.
+  * This effect does not prevent the wearer from walking into the powdered snow from the side.
+  * Only the boots in the armor set are required for this effect to take place.
+
+```Java
+if (((LivingEntity)entity).getEquippedStack(EquipmentSlot.FEET).isOf(ArmorsRegistry.armorItems.get(ArmorSets.RUGGED_CLIMBING_GEAR).get(EquipmentSlot.FEET)) ||
+((LivingEntity)entity).getEquippedStack(EquipmentSlot.FEET).isOf(ArmorsRegistry.armorItems.get(ArmorSets.GOAT).get(EquipmentSlot.FEET)))
+  cir.setReturnValue(true);
 ```
 ---
 
