@@ -144,7 +144,7 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 (![Nimble Turtle Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/nimble_turtle_armor_helmet.png?raw=true)
 [Nimble Turtle Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#NimbleTurtleArmor "Link to Nimble Turtle Armor Stats and Recipe") )
 * ![Wolf Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/wolf_armor_helmet.png?raw=true)
-[Wolf Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#WolfArmor "Link to Wolf Armor Stats and Recipe")
+[Wolf Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#wolf-armor "Link to Wolf Armor Stats and Recipe")
 (![Black Wolf Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/black_wolf_armor_helmet.png?raw=true)
 [Black Wolf Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#BlackWolfArmor "Link to Black Wolf Armor Stats and Recipe") , 
 ![Fox Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/fox_armor_helmet.png?raw=true)
