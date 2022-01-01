@@ -398,7 +398,7 @@ ShulkerBulletEntity shulkerBulletEntity =
 ```
 ---
 
-<h2 id=SnowArmorBonus">Snow Armor</h2>
+<h2 id="SnowArmorBonus">Snow Armor</h2>
 
   ### Lightfooted
 
