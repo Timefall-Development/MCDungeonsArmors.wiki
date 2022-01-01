@@ -5,7 +5,7 @@ To return to the **Armors** page, click [here](https://github.com/chronosacaria/
 ---
 
 
-<h2 id="battle-robe">Battle Robe</h2>
+<h2 id="BattleRobe">Battle Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -47,7 +47,7 @@ To return to the **Armors** page, click [here](https://github.com/chronosacaria/
 
 ---
 
-<h2 id="splendid-robe">Splendid Robe</h2>
+<h2 id="SplendidRobe">Splendid Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -88,7 +88,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="beenest-armor">Beenest Armor</h2>
+<h2 id="BeenestArmor">Beenest Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -146,7 +146,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="beehive-armor">Beehive Armor</h2>
+<h2 id="BeehiveArmor">Beehive Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -195,7 +195,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="champions-armor">Champion's Armor</h2>
+<h2 id="ChampionsArmor">Champion's Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -211,7 +211,7 @@ No Recipe
 
 ---
 
-<h2 id="heros-armor">Hero's Armor</h2>
+<h2 id="HerosArmor">Hero's Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -263,7 +263,7 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
 
 ---
 
-<h2 id="climbing-gear">Climbing Gear</h2>
+<h2 id="ClimbingGear">Climbing Gear</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -310,7 +310,7 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
 
 ---
 
-<h2 id="rugged-climbing-gear">Rugged Climbing Gear</h2>
+<h2 id="RuggedClimbingGear">Rugged Climbing Gear</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -357,7 +357,7 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 
 ---
 
-<h2 id="dark-armor">Dark Armor</h2>
+<h2 id="DarkArmor">Dark Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -373,7 +373,7 @@ No Recipe
 
 ---
 
-<h2 id="titans-shroud">Titan's Shroud</h2>
+<h2 id="TitansShroud">Titan's Shroud</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -426,7 +426,7 @@ Set Bonus: [Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="emerald-gear">Emerald Gear</h2>
+<h2 id="EmeraldGear">Emerald Gear</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -475,7 +475,7 @@ AS := Attack Speed
 
 ---
 
-<h2 id="opulent-armor">Opulent Armor</h2>
+<h2 id="OpulentArmor">Opulent Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -525,7 +525,7 @@ Set Bonus: [Luck](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bon
 
 ---
 
-<h2 id="gilded-glory">Gilded Glory</h2>
+<h2 id="GildedGlory">Gilded Glory</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -543,7 +543,7 @@ No Recipe
 
 ---
 
-<h2 id="entertainers-garb">Entertainer's Garb</h2>
+<h2 id="EntertainersGarb">Entertainer's Garb</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -557,7 +557,7 @@ No Recipe
 
 ---
 
-<h2 id="troubadour">Troubadour</h2>
+<h2 id="Troubadour">Troubadour</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -605,7 +605,7 @@ Set Bonus: [Troubadour's Charisma](https://github.com/chronosacaria/MCDungeonsAr
 
 ---
 
-<h2 id="evocation-robe">Evocation Robe</h2>
+<h2 id="EvocationRobe">Evocation Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -646,7 +646,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="ember-robe">Ember Robe</h2>
+<h2 id="EmberRobe">Ember Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -687,7 +687,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="verdant-robe">Verdant Robe</h2>
+<h2 id="VerdantRobe">Verdant Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -728,7 +728,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="ghostly-armor">Ghostly Armor</h2>
+<h2 id="GhostlyArmor">Ghostly Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -776,7 +776,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="ghost-kindler">Ghost Kindler</h2>
+<h2 id="GhostKindler">Ghost Kindler</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -824,7 +824,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="goat-gear">Goat Gear</h2>
+<h2 id="GoatGear">Goat Gear</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -874,7 +874,7 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 
 ---
 
-<h2 id="grim-armor">Grim Armor</h2>
+<h2 id="GrimArmor">Grim Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -922,7 +922,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="wither-armor">Wither Armor</h2>
+<h2 id="WitherArmor">Wither Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -972,7 +972,7 @@ Set Bonus: [Withered](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set
 
 ---
 
-<h2 id="gourdian-armor">Gourdian Armor</h2>
+<h2 id="GourdianArmor">Gourdian Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1022,7 +1022,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 
 ---
 
-<h2 id="guards-armor">Guard's Armor</h2>
+<h2 id="GuardsArmor">Guard's Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1069,7 +1069,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 
 ---
 
-<h2 id="curious-armor">Curious Armor</h2>
+<h2 id="CuriousArmor">Curious Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1115,7 +1115,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 
 ---
 
-<h2 id="hunters-armor">Hunter's Armor</h2>
+<h2 id="HuntersArmor">Hunter's Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1140,7 +1140,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 
 ---
 
-<h2 id="archers-armor">Archer's Armor</h2>
+<h2 id="ArchersArmor">Archer's Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1186,7 +1186,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 
 ---
 
-<h2 id="living-vines-armor">Living Vines Armor</h2>
+<h2 id="LivingVinesArmor">Living Vines Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1235,7 +1235,7 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 
 ---
 
-<h2 id="sprout-armor">Sprout Armor</h2>
+<h2 id="SproutArmor">Sprout Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1283,7 +1283,7 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 
 ---
 
-<h2 id="mercenary-armor">MercenaryArmor</h2>
+<h2 id="MercenaryArmor">MercenaryArmor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1330,7 +1330,7 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 
 ---
 
-<h2 id="renegade-armor">Renegade Armor</h2>
+<h2 id="RenegadeArmor">Renegade Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1379,7 +1379,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="hungry-horror">Hungry Horror</h2>
+<h2 id="HungryHorror">Hungry Horror</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1432,7 +1432,7 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 ---
 
-<h2 id="mystery-armor">Mystery Armor</h2>
+<h2 id="MysteryArmor">Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1446,7 +1446,7 @@ No Recipe
 
 ---
 
-<h2 id="red-mystery-armor">Red Mystery Armor</h2>
+<h2 id="RedMysteryArmor">Red Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1460,7 +1460,7 @@ No Recipe
 
 ---
 
-<h2 id="white-mystery-armor">White Mystery Armor</h2>
+<h2 id="WhiteMysteryArmor">White Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1474,7 +1474,7 @@ No Recipe
 
 ---
 
-<h2 id="green-mystery-armor">Green Mystery Armour</h2>
+<h2 id="GreenMysteryArmor">Green Mystery Armour</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1488,7 +1488,7 @@ No Recipe
 
 ---
 
-<h2 id="blue-mystery-armor">Blue Mystery Armour</h2>
+<h2 id="BlueMysteryArmor">Blue Mystery Armour</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1502,7 +1502,7 @@ No Recipe
 
 ---
 
-<h2 id="purple-mystery-armor">Purple Mystery Armour</h2>
+<h2 id="PurpleMysteryArmor">Purple Mystery Armour</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1516,7 +1516,7 @@ No Recipe
 
 ---
 
-<h2 id="ocelot-armor">Ocelot Armor</h2>
+<h2 id="OcelotArmor">Ocelot Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1564,7 +1564,7 @@ Spd := Speed (Movement)
 
 ---
 
-<h2 id="shadow-walker">Shadow Walker</h2>
+<h2 id="ShadowWalker">Shadow Walker</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1617,7 +1617,7 @@ Set Bonus: [Sprinting, No Fall Damage](https://github.com/chronosacaria/MCDungeo
 
 ---
 
-<h2 id="phantom-armor">Phantom Armor</h2>
+<h2 id="PhantomArmor">Phantom Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1668,7 +1668,7 @@ Set Bonus: [Slow Falling](https://github.com/chronosacaria/MCDungeonsArmors/wiki
 
 ---
 
-<h2 id="frost-bite">Frost Bite</h2>
+<h2 id="FrostBite">Frost Bite</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1718,7 +1718,7 @@ Set Bonus: [Slow Falling, Frost Bite](https://github.com/chronosacaria/MCDungeon
 
 ---
 
-<h2 id="piglin-armor">Piglin Armor</h2>
+<h2 id="PiglinArmor">Piglin Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1765,7 +1765,7 @@ Set Bonus: [Slow Falling, Frost Bite](https://github.com/chronosacaria/MCDungeon
 
 ---
 
-<h2 id="golden-piglin-armor">Golden Piglin Armor</h2>
+<h2 id="GoldenPiglinArmor">Golden Piglin Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1813,7 +1813,7 @@ Set Bonus: [Piglin Fooling](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="plate-armor">Plate Armor</h2>
+<h2 id="PlateArmor">Plate Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1863,7 +1863,7 @@ Spd := Speed (Movement)
 
 ---
 
-<h2 id="full-metal-armor">Full Metal Armor</h2>
+<h2 id="FullMetalArmor">Full Metal Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1913,7 +1913,7 @@ Spd := Speed (Movement)
 
 ---
 
-<h2 id="cauldron-armor">Cauldron Armor</h2>
+<h2 id="CauldronArmor">Cauldron Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1965,7 +1965,7 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
 
 ---
 
-<h2 id="reinforced-mail">Reinforced Mail</h2>
+<h2 id="ReinforcedMail">Reinforced Mail</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2009,7 +2009,7 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
 
 ---
 
-<h2 id="stalwart-armor">Stalwart Armor</h2>
+<h2 id="StalwartArmor">Stalwart Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2055,7 +2055,7 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
 
 ---
 
-<h2 id="scale-mail">Scale Mail</h2>
+<h2 id="ScaleMail">Scale Mail</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2096,7 +2096,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="highland-armor">Highland Armor</h2>
+<h2 id="HighlandArmor">Highland Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2146,7 +2146,7 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 
 ---
 
-<h2 id="shulker-armor">Shulker Armor</h2>
+<h2 id="ShulkerArmor">Shulker Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2192,7 +2192,7 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 
 ---
 
-<h2 id="sturdy-shulker-armor">Sturdy Shulker Armor</h2>
+<h2 id="SturdyShulkerArmor">Sturdy Shulker Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2242,7 +2242,7 @@ Set Bonus: [Levitation Immunity, Shulker Bullets](https://github.com/chronosacar
 
 ---
 
-<h2 id="snow-armor">Snow Armor</h2>
+<h2 id="SnowArmor">Snow Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2290,7 +2290,7 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 
 ---
 
-<h2 id="frost-armor">Frost Armor</h2>
+<h2 id="FrostArmor">Frost Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2338,7 +2338,7 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="soul-robe">Soul Robe</h2>
+<h2 id="SoulRobe">Soul Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2384,7 +2384,7 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="souldancer-robe">Souldancer Robe</h2>
+<h2 id="SouldancerRobe">Souldancer Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2431,7 +2431,7 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="spelunker-armor">Spelunker Armor</h2>
+<h2 id="SpelunkerArmor">Spelunker Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2477,7 +2477,7 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 ---
 
-<h2 id="cave-crawler">Cave Crawler</h2>
+<h2 id="CaveCrawler">Cave Crawler</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2527,7 +2527,7 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 
 ---
 
-<h2 id="squid-armor">Squid Armor</h2>
+<h2 id="SquidArmor">Squid Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2573,7 +2573,7 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 
 ---
 
-<h2 id="glow-squid-armor">Glow Squid Armor</h2>
+<h2 id="GlowSquidArmor">Glow Squid Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2621,7 +2621,7 @@ Set Bonus: [Water Breathing](https://github.com/chronosacaria/MCDungeonsArmors/w
 
 ---
 
-<h2 id="teleportation-robe">Teleportation Robe</h2>
+<h2 id="TeleportationRobe">Teleportation Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2669,7 +2669,7 @@ Set Bonus: [Enderman-like Teleportation](https://github.com/chronosacaria/MCDung
 
 ---
 
-<h2 id="unstable-robe">Unstable Robe</h2>
+<h2 id="UnstableRobe">Unstable Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2718,7 +2718,7 @@ Set Bonus: [Controlled Teleportation, Enderman-like Teleportation](https://githu
 
 ---
 
-<h2 id="thief-armor">Thief Armor</h2>
+<h2 id="ThiefArmor">Thief Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2766,7 +2766,7 @@ Set Bonus: [Invisibility](https://github.com/chronosacaria/MCDungeonsArmors/wiki
 
 ---
 
-<h2 id="spider-armor">Spider Armor</h2>
+<h2 id="SpiderArmor">Spider Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2816,7 +2816,7 @@ Set Bonus: [Wall Climbing, Cobweb Walking](https://github.com/chronosacaria/MCDu
 
 ---
 
-<h2 id="turtle-armor">Turtle Armor</h2>
+<h2 id="TurtleArmor">Turtle Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2863,7 +2863,7 @@ Set Bonus: [Wall Climbing, Cobweb Walking](https://github.com/chronosacaria/MCDu
 
 ---
 
-<h2 id="nimble-turtle-armor">Nimble Turtle Armor</h2>
+<h2 id="NimbleTurtleArmor">Nimble Turtle Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2912,7 +2912,7 @@ Set Bonus: [Nimble Turtle Resilience](https://github.com/chronosacaria/MCDungeon
 
 ---
 
-<h2 id="wolf-armor">Wolf Armor</h2>
+<h2 id="WolfArmor">Wolf Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -2962,7 +2962,7 @@ AS := Attack Speed
 
 ---
 
-<h2 id="black-wolf-armor">Black Wolf Armor</h2>
+<h2 id="BlackWolfArmor">Black Wolf Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -3014,7 +3014,7 @@ Set Bonus: [Leader of the Pack](https://github.com/chronosacaria/MCDungeonsArmor
 
 ---
 
-<h2 id="fox-armor">Fox Armor</h2>
+<h2 id="FoxArmor">Fox Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -3062,7 +3062,7 @@ AD := Attack Damage
 
 ---
 
-<h2 id="arctic-fox-armor">Arctic Fox Armor</h2>
+<h2 id="ArcticFoxArmor">Arctic Fox Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
