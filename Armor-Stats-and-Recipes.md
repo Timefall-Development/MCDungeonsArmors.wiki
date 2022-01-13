@@ -159,36 +159,49 @@ AD := Attack Damage
 AD := Attack Damage
 
 <details>
-<summary></summary>
+<summary>Beehive Helmet Recipe Item List</summary>
 <ul>
+  <li>Beenest Helmet x1</li>
+  <li>Upgrade Core - Hive x1</li>
 </ul>
 </details>
 
 ![Beehive Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/BeehiveArmor/BeehiveHelmet.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beehive Chestplate Recipe Item List</summary>
 <ul>
+  <li>Beenest Chestplate x1</li>
+  <li>Upgrade Core - Hive x1</li>
 </ul>
 </details>
 
 ![Beehive Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/BeehiveArmor/BeehiveChestplate.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beehive Leggings Recipe Item List</summary>
 <ul>
+  <li>Beenest Leggings x1</li>
+  <li>Upgrade Core - Hive x1</li>
 </ul>
 </details>
 
 ![Beehive Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/BeehiveArmor/BeehiveLeggings.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beehive Tasset Recipe Item List</summary>
 <ul>
+  <li>Beenest Tasset x1</li>
+  <li>Upgrade Core - Hive x1</li>
 </ul>
 </details>
 
 ![Beehive Tasset Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/BeehiveArmor/BeehiveTasset.png?raw=true)
 <details>
-<summary></summary>
+<summary>Beehive Armor Set Recipe Item List</summary>
 <ul>
+  <li>Beenest Helmet x1</li>
+  <li>Beenest Chestplate x1</li>
+  <li>Beenest Leggings x1</li>
+  <li>Beenest Tasset x1</li>
+  <li>Upgrade Core - Hive x4</li>
 </ul>
 </details>
 
@@ -369,8 +382,39 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 
 AD := Attack Damage
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
+![Dark Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/DarkArmor/DarkHelmet.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![DarkChestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/DarkArmor/DarkChestplate.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Dark Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/DarkArmor/DarkLeggings.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Dark Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/DarkArmor/DarkBoots.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 ---
 
 <h2 id="TitansShroud">Titan's Shroud</h2>
@@ -423,6 +467,54 @@ Set Bonus: [Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wi
 </ul>
 </details>
 
+
+---
+
+<h2 id="RoyalGuardArmor">Royal Guard Armor</h2>
+
+|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
+|:--------------------:|:--------------------:|:--------------------:|
+| Helmet               | 3 (0)                | +7.5% AD             |
+| Chestplate           | 8 (0)                | +7.5% AD             |
+| Leggings             | 6 (0)                | +7.5% AD             |
+| Boots                | 3 (0)                | +7.5% AD             |
+| Total                | 20 (0)               | +30% AD              |
+
+AD := Attack Damage
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Royal Guard Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/RoyalGuardArmor/RoyalGuardHelmet.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Royal Guard Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/RoyalGuardArmor/RoyalGuardChestplate.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Royal Guard Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/RoyalGuardArmor/RoyalGuardLeggings.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Royal Guard Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/RoyalGuardArmor/RoyalGuardBoots.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
@@ -539,7 +631,39 @@ AS := Attack Speed
 
 Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GildedGloryBonus "Link to Gilded Glory Set Bonus Description")
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Gilded Glory Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/GildedGlory/GildedGloryHelmet.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Gilded Glory Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/GildedGlory/GildedGloryChestplate.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Gilded Glory Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/GildedGlory/GildedGloryLeggings.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Gilded Glory Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Smithing%20Recipes/GildedGlory/GildedGloryBoots.png?raw=true)
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
@@ -1429,21 +1553,6 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 </ul>
 </details>
 
-
----
-
-<h2 id="MysteryArmor">Mystery Armor</h2>
-
-|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
-|:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
-
-No Recipe
-
 ---
 
 <h2 id="RedMysteryArmor">Red Mystery Armor</h2>
@@ -1456,7 +1565,43 @@ No Recipe
 | Boots                | 3 (0)                | None                 |
 | Total                | 20 (0)               | None                 |
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Red Mystery Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/RedMysteryArmor/RedMysteryHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Red Mystery Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/RedMysteryArmor/RedMysteryChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Red Mystery Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/RedMysteryArmor/RedMysteryLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Red Mystery Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/RedMysteryArmor/RedMysteryBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
@@ -1470,11 +1615,47 @@ No Recipe
 | Boots                | 3 (0)                | None                 |
 | Total                | 20 (0)               | None                 |
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![White Mystery Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/WhiteMysteryArmor/WhiteMysteryHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![White Mystery Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/WhiteMysteryArmor/WhiteMysteryChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![White Mystery Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/WhiteMysteryArmor/WhiteMysteryLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![White Mystery Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/WhiteMysteryArmor/WhiteMysteryBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
-<h2 id="GreenMysteryArmor">Green Mystery Armour</h2>
+<h2 id="GreenMysteryArmor">Green Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1484,11 +1665,47 @@ No Recipe
 | Boots                | 3 (0)                | None                 |
 | Total                | 20 (0)               | None                 |
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Green Mystery Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/GreenMysteryArmor/GreenMysteryHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Green Mystery Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/GreenMysteryArmor/GreenMysteryChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Green Mystery Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/GreenMysteryArmor/GreenMysteryLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Green Mystery Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/GreenMysteryArmor/GreenMysteryBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
-<h2 id="BlueMysteryArmor">Blue Mystery Armour</h2>
+<h2 id="BlueMysteryArmor">Blue Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1498,11 +1715,47 @@ No Recipe
 | Boots                | 3 (0)                | None                 |
 | Total                | 20 (0)               | None                 |
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Blue Mystery Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BlueMysteryArmor/BlueMysteryHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Blue Mystery Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BlueMysteryArmor/BlueMysteryChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Blue Mystery Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BlueMysteryArmor/BlueMysteryLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Blue Mystery Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/BlueMysteryArmor/BlueMysteryBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
-<h2 id="PurpleMysteryArmor">Purple Mystery Armour</h2>
+<h2 id="PurpleMysteryArmor">Purple Mystery Armor</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
@@ -1512,7 +1765,43 @@ No Recipe
 | Boots                | 3 (0)                | None                 |
 | Total                | 20 (0)               | None                 |
 
-No Recipe
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Purple Mystery Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/PurpleMysteryArmor/PurpleMysteryHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Purple Mystery Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/PurpleMysteryArmor/PurpleMysteryChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Purple Mystery Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/PurpleMysteryArmor/PurpleMysteryLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Purple Mystery Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/PurpleMysteryArmor/PurpleMysteryBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
@@ -2621,6 +2910,56 @@ Set Bonus: [Water Breathing](https://github.com/chronosacaria/MCDungeonsArmors/w
 
 ---
 
+<h2 id="SweetTooth">Sweet Tooth</h2>
+
+|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
+|:--------------------:|:--------------------:|:--------------------:|
+| Helmet               | 2 (0)                | None                 |
+| Chestplate           | 6 (0)                | None                 |
+| Leggings             | 5 (0)                | None                 |
+| Boots                | 2 (0)                | None                 |
+| Total                | 15 (0)               | None                 |
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Sweet Tooth Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/SweetTooth/SweetToothHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Sweet Tooth Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/SweetTooth/SweetToothChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Sweet Tooth Leggings Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/SweetTooth/SweetToothLeggings.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Sweet Tooth Boots Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/SweetTooth/SweetToothBoots.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+---
+
 <h2 id="TeleportationRobe">Teleportation Robe</h2>
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
@@ -2909,6 +3248,48 @@ Set Bonus: [Nimble Turtle Resilience](https://github.com/chronosacaria/MCDungeon
 </ul>
 </details>
 
+
+---
+
+<h2 id="Vanguard Armor">Vanguard Armor</h2>
+
+|    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
+|:--------------------:|:--------------------:|:--------------------:|
+| Helmet               | 2 (0)                | None                 |
+| Chestplate           | 5 (0)                | None                 |
+| Leggings             | 4 (0)                | None                 |
+| Boots                | N/A                  | N/A                  |
+| Total                | 11 (0)               | None                 |
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Vanguard Armor Helmet Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/VanguardArmor/VanguardHelmet.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Vanguard Armor Chestplate Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/VanguardArmor/VanguardChestplate.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
+
+![Vanguard Armor Belt Recipe Image](https://github.com/chronosacaria/mcdx-wiki-images/blob/main/MCDA%20Wiki/Crafting%20Recipes/VanguardArmor/VanguardBelt.png?raw=true)
+
+<details>
+<summary></summary>
+<ul>
+</ul>
+</details>
 
 ---
 
