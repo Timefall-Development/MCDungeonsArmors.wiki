@@ -1,5 +1,7 @@
 Click the name of an armor set to be brought to the Stats and Recipe information for that set.
 
+This is a little buggy due to images not always loading quickly. If you are not brought to the proper location, use "Ctrl-f" to search for the armor set you are looking for.
+
 ---
 
 Find **Stats and Recipes** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes "Link to Armor Stats and Recipes Page") and **Set Bonuses** for armor [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses "Link to Armor Set Bonuses Page").
@@ -25,7 +27,9 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 * ![Dark Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/dark_armor_helmet.png?raw=true)
 [Dark Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#DarkArmor "Link to Dark Armor Stats and Recipe")
 (![Titan's Shroud Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/titans_shroud_helmet.png?raw=true)
-[Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#TitansShroud "Link to Titan's Shroud Stats and Recipe") )
+[Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#TitansShroud "Link to Titan's Shroud Stats and Recipe") , 
+![Royal Guard Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/royal_guard_armor_helmet.png?raw=true)
+[Royal Guard Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#RoyalGuardArmor "Link to Royal Guard Armor Stats and Recipe") )
 * ![Emerald Gear Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/emerald_gear_chestplate.png?raw=true)
 [Emerald Gear](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#EmeraldGear "Link to Emerald Gear Stats and Recipe")
 (![Opulent Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/opulent_armor_chestplate.png?raw=true)
@@ -73,7 +77,7 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 ![Hungry Horror Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/hungry_horror_helmet.png?raw=true)
 [Hungry Horror](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#HungyHorror "Link to Hungry Horror Stats and Recipe") )
 * ![Mystery Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/red_mystery_armor_helmet.png?raw=true)
-[Mystery Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#MysteryArmor "Link to Mystery Armor Stats and Recipe")
+[Mystery Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#RedMysteryArmor "Link to Mystery Armor Stats and Recipe")
 (![Red Mystery Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/red_mystery_armor_helmet.png?raw=true)
 [Red](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#RedMysteryArmor "Link to Red Mystery Armor Stats and Recipe") , 
 ![White Mystery Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/white_mystery_armor_helmet.png?raw=true)
@@ -83,8 +87,7 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 ![Blue Mystery Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/blue_mystery_armor_helmet.png?raw=true)
 [Blue](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#BlueMysteryArmor "Link to Blue Mystery Armor Stats and Recipe") , 
 ![Purple Mystery Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/purple_mystery_armor_helmet.png?raw=true)
-[Purple](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#PurpleMysteryArmor "Link to Purple Mystery Armor Stats and Recipe")
-)
+[Purple](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#PurpleMysteryArmor "Link to Purple Mystery Armor Stats and Recipe") )
 * ![Ocelot Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/ocelot_armor_helmet.png?raw=true)
 [Ocelot Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#OcelotArmor "Link to Ocelot Armor Stats and Recipe")
 (![Shadow Walker Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/shadow_walker_helmet.png?raw=true)
@@ -131,6 +134,8 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 [Squid Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SquidArmor "Link to Squid Armor Stats and Recipe")
 (![Glow Squid Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/glow_squid_armor_helmet.png?raw=true)
 [Glow Squid Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#GlowSquidArmor "Link to Glow Squid Armor Stats and Recipe") )
+* ![Sweet Tooth Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/sweet_tooth_helmet.png?raw=true)
+[Sweet Tooth](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#SweetTooth "Link to Sweet Tooth Stats and Recipe")
 * ![Teleportation Robe Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/teleportation_robe_helmet.png?raw=true)
 [Teleportation Robe](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#TeleportationRobe "Link to Teleportation Robe Stats and Recipe")
 (![Unstable Robe Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/unstable_robe_helmet.png?raw=true)
@@ -143,11 +148,13 @@ To return to the **Home** page, click [here](https://github.com/chronosacaria/MC
 [Turtle Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#TurtleArmor "Link to Turtle Armor Stats and Recipe")
 (![Nimble Turtle Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/nimble_turtle_armor_helmet.png?raw=true)
 [Nimble Turtle Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#NimbleTurtleArmor "Link to Nimble Turtle Armor Stats and Recipe") )
+* ![Vanguard Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/vanguard_armor_helmet.png?raw=true)
+[Vanguard Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#VanguardArmor "Link to Vanguard Armor Stats and Recipe")
 * ![Wolf Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/wolf_armor_helmet.png?raw=true)
 [Wolf Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#WolfArmor "Link to Wolf Armor Stats and Recipe")
 (![Black Wolf Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/black_wolf_armor_helmet.png?raw=true)
 [Black Wolf Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#BlackWolfArmor "Link to Black Wolf Armor Stats and Recipe") , 
 ![Fox Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/fox_armor_helmet.png?raw=true)
-[Fox Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#FoxArmor "Link to Fox Armor Stats and Recipe") 
+[Fox Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes "Link to Fox Armor Stats and Recipe") 
 [![Arctic Fox Armor Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/arctic_fox_armor_helmet.png?raw=true)
 [Arctic Fox Armor](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armor-Stats-and-Recipes#ArcticFoxArmor "Link to Arctic Fox Armor Stats and Recipe") ] )
