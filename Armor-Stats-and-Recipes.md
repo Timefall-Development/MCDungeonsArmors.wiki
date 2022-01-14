@@ -212,11 +212,11 @@ AD := Attack Damage
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | +3.75% AD            |
-| Chestplate           | 8 (0)                | +3.75% AD            |
-| Leggings             | 6 (0)                | +3.75% AD            |
-| Boots                | 3 (0)                | +3.75% AD            |
-| Total                | 20 (0)               | +15% AD              |
+| Helmet               | 3 (1)                | +3.75% AD            |
+| Chestplate           | 8 (1)                | +3.75% AD            |
+| Leggings             | 6 (1)                | +3.75% AD            |
+| Boots                | 3 (1)                | +3.75% AD            |
+| Total                | 20 (4)               | +15% AD              |
 
 AD := Attack Damage
 
@@ -374,11 +374,11 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | +3.75% AD            |
-| Chestplate           | 8 (0)                | +3.75% AD            |
-| Leggings             | 6 (0)                | +3.75% AD            |
-| Boots                | 3 (0)                | +3.75% AD            |
-| Total                | 20 (0)               | +15% AD              |
+| Helmet               | 3 (1)                | +3.75% AD            |
+| Chestplate           | 8 (1)                | +3.75% AD            |
+| Leggings             | 6 (1)                | +3.75% AD            |
+| Boots                | 3 (1)                | +3.75% AD            |
+| Total                | 20 (4)               | +15% AD              |
 
 AD := Attack Damage
 
@@ -421,11 +421,11 @@ AD := Attack Damage
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | +7.5% AD , +3.75% AS |
-| Chestplate           | 8 (0)                | +7.5% AD , +3.75% AS |
-| Leggings             | 6 (0)                | +7.5% AD , +3.75% AS |
-| Boots                | 3 (0)                | +7.5% AD , +3.75% AS |
-| Total                | 20 (0)               | +30% AD , +15% AS    |
+| Helmet               | 3 (2)                | +7.5% AD , +3.75% AS |
+| Chestplate           | 8 (2)                | +7.5% AD , +3.75% AS |
+| Leggings             | 6 (2)                | +7.5% AD , +3.75% AS |
+| Boots                | 3 (2)                | +7.5% AD , +3.75% AS |
+| Total                | 20 (8)               | +30% AD , +15% AS    |
 
 AD := Attack Damage
 
@@ -474,11 +474,11 @@ Set Bonus: [Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | +7.5% AD             |
-| Chestplate           | 8 (0)                | +7.5% AD             |
-| Leggings             | 6 (0)                | +7.5% AD             |
-| Boots                | 3 (0)                | +7.5% AD             |
-| Total                | 20 (0)               | +30% AD              |
+| Helmet               | 3 (1.5)              | +7.5% AD             |
+| Chestplate           | 8 (1.5)              | +7.5% AD             |
+| Leggings             | 6 (1.5)              | +7.5% AD             |
+| Boots                | 3 (1.5)              | +7.5% AD             |
+| Total                | 20 (6)               | +30% AD              |
 
 AD := Attack Damage
 
@@ -1559,11 +1559,11 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
+| Helmet               | 3 (1.5)              | None                 |
+| Chestplate           | 8 (1.5)              | None                 |
+| Leggings             | 6 (1.5)              | None                 |
+| Boots                | 3 (1.5)              | None                 |
+| Total                | 20 (6)               | None                 |
 
 <details>
 <summary></summary>
@@ -1609,11 +1609,11 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
+| Helmet               | 3 (1.5)              | None                 |
+| Chestplate           | 8 (1.5)              | None                 |
+| Leggings             | 6 (1.5)              | None                 |
+| Boots                | 3 (1.5)              | None                 |
+| Total                | 20 (6)               | None                 |
 
 <details>
 <summary></summary>
@@ -1659,11 +1659,11 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
+| Helmet               | 3 (1.5)              | None                 |
+| Chestplate           | 8 (1.5)              | None                 |
+| Leggings             | 6 (1.5)              | None                 |
+| Boots                | 3 (1.5)              | None                 |
+| Total                | 20 (6)               | None                 |
 
 <details>
 <summary></summary>
@@ -1709,11 +1709,11 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
+| Helmet               | 3 (1.5)              | None                 |
+| Chestplate           | 8 (1.5)              | None                 |
+| Leggings             | 6 (1.5)              | None                 |
+| Boots                | 3 (1.5)              | None                 |
+| Total                | 20 (6)               | None                 |
 
 <details>
 <summary></summary>
@@ -1759,11 +1759,11 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | None                 |
-| Chestplate           | 8 (0)                | None                 |
-| Leggings             | 6 (0)                | None                 |
-| Boots                | 3 (0)                | None                 |
-| Total                | 20 (0)               | None                 |
+| Helmet               | 3 (1.5)              | None                 |
+| Chestplate           | 8 (1.5)              | None                 |
+| Leggings             | 6 (1.5)              | None                 |
+| Boots                | 3 (1.5)              | None                 |
+| Total                | 20 (6)               | None                 |
 
 <details>
 <summary></summary>
@@ -2106,11 +2106,11 @@ Set Bonus: [Piglin Fooling](https://github.com/chronosacaria/MCDungeonsArmors/wi
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 3 (0)                | +5% AD , -3.75% Spd  |
-| Chestplate           | 8 (0)                | +5% AD , -3.75% Spd  |
-| Leggings             | 6 (0)                | +5% AD , -3.75% Spd  |
-| Boots                | 3 (0)                | +5% AD , -3.75% Spd  |
-| Total                | 20 (0)               | +20% AD , -15% Spd   |
+| Helmet               | 3 (1.5)              | +5% AD , -3.75% Spd  |
+| Chestplate           | 8 (1.5)              | +5% AD , -3.75% Spd  |
+| Leggings             | 6 (1.5)              | +5% AD , -3.75% Spd  |
+| Boots                | 3 (1.5)              | +5% AD , -3.75% Spd  |
+| Total                | 20 (6)               | +20% AD , -15% Spd   |
 
 AD := Attack Damage
 
@@ -2156,11 +2156,11 @@ Spd := Speed (Movement)
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 4 (0)                | +5% AD , -2.5% Spd  |
-| Chestplate           | 9 (0)                | +5% AD , -2.5% Spd  |
-| Leggings             | 7 (0)                | +5% AD , -2.5% Spd  |
-| Boots                | 4 (0)                | +5% AD , -2.5% Spd  |
-| Total                | 24 (0)               | +20% AD , -10% Spd   |
+| Helmet               | 4 (3)                | +5% AD , -2.5% Spd   |
+| Chestplate           | 9 (3)                | +5% AD , -2.5% Spd   |
+| Leggings             | 7 (3)                | +5% AD , -2.5% Spd   |
+| Boots                | 4 (3)                | +5% AD , -2.5% Spd   |
+| Total                | 24 (12)              | +20% AD , -10% Spd   |
 
 AD := Attack Damage
 
@@ -2206,11 +2206,11 @@ Spd := Speed (Movement)
 
 |    **Armor Piece**   | **Armor (Toughness)**|   **Other Effects**  |
 |:--------------------:|:--------------------:|:--------------------:|
-| Helmet               | 4 (0)                | +5% AD , -2.5% Spd  |
-| Chestplate           | 9 (0)                | +5% AD , -2.5% Spd  |
-| Leggings             | 7 (0)                | +5% AD , -2.5% Spd  |
-| Boots                | 4 (0)                | +5% AD , -2.5% Spd  |
-| Total                | 24 (0)               | +20% AD , -10% Spd   |
+| Helmet               | 4 (2)                | +5% AD , -2.5% Spd   |
+| Chestplate           | 9 (2)                | +5% AD , -2.5% Spd   |
+| Leggings             | 7 (2)                | +5% AD , -2.5% Spd   |
+| Boots                | 4 (2)                | +5% AD , -2.5% Spd   |
+| Total                | 24 (8)               | +20% AD , -10% Spd   |
 
 AD := Attack Damage
 
