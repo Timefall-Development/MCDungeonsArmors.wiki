@@ -1,3 +1,5 @@
+DISCLAIMER: This page is very much a work in progress so a lot is missing, please be patient and trust the process!
+
 # Crafted Items
 
 ## Upgrade Cores
