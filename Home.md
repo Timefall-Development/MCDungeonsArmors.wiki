@@ -7,3 +7,5 @@ This wiki will maintain the current information of the latest update available. 
 Check out the armors added [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Armors "Link to Armors Page of this Wiki").
 
 Check out the enchantments added [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Enchantments "Link to Enchantments Page of this Wiki").
+
+Check out the items added [here](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Items "Link to Items Page of this Wiki").
