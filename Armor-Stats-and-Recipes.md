@@ -44,6 +44,7 @@ To return to the **Armors** page, click [here](https://github.com/chronosacaria/
 </ul>
 </details>
 
+Can be repaired with: Black Bolt of Fabric
 
 ---
 
@@ -85,6 +86,8 @@ AD := Attack Damage
   <li>Upgrade Core - Magicked x2</li>
 </ul>
 </details>
+
+Can be repaired with: Purple Bolt of Fabric
 
 ---
 
@@ -143,6 +146,8 @@ AD := Attack Damage
   <li>Bee Nest x4</li>
 </ul>
 </details>
+
+Can be repaired with: Honeycomb
 
 ---
 
@@ -205,6 +210,8 @@ AD := Attack Damage
 </ul>
 </details>
 
+Can be repaired with: Honeycomb
+
 ---
 
 <h2 id="ChampionsArmor">Champion's Armor</h2>
@@ -220,6 +227,8 @@ AD := Attack Damage
 AD := Attack Damage
 
 No Recipe
+
+Can be repaired with: Netherite Scrap
 
 ---
 
@@ -285,6 +294,8 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
   <li>Upgrade Core - Metal x4</li>
 </ul>
 </details>
+
+Can be repaired with: Netherite Scrap
 
 ---
 
@@ -357,6 +368,7 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
 </ul>
 </details>
 
+Can be repaired with: Leather
 
 ---
 
@@ -417,6 +429,8 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
   <li>Upgrade Core - Frost x4</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -481,6 +495,9 @@ AD := Attack Damage
   <li>Black Bolt of Fabric x11<li>
 </ul>
 </details>
+
+Can be repaired with: Netherite Scrap
+
 ---
 
 <h2 id="TitansShroud">Titan's Shroud</h2>
@@ -546,6 +563,7 @@ Set Bonus: [Titan's Shroud](https://github.com/chronosacaria/MCDungeonsArmors/wi
 </ul>
 </details>
 
+Can be repaired with: Netherite Scrap
 
 ---
 
@@ -605,9 +623,10 @@ AD := Attack Damage
   <li>Dark Leggings x1</li>
   <li>Dark Boots x1</li>
   <li>Totem of Undying x4</li>
-  
 </ul>
 </details>
+
+Can be repaired with: Netherite Scrap
 
 ---
 
@@ -673,6 +692,7 @@ AS := Attack Speed
 </ul>
 </details>
 
+Can be repaired with: Emerald
 
 ---
 
@@ -737,6 +757,8 @@ Set Bonus: [Luck](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bon
 </ul>
 </details>
 
+Can be repaired with: Emerald
+
 ---
 
 <h2 id="GildedGlory">Gilded Glory</h2>
@@ -800,6 +822,8 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
 </ul>
 </details>
 
+Can be repaired with: Emerald
+
 ---
 
 <h2 id="EntertainersGarb">Entertainer's Garb</h2>
@@ -813,6 +837,8 @@ Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmo
 | Total                | 11 (0)               | None                 |
 
 No Recipe
+
+Can be repaired with: Cyan Bolt of Fabric
 
 ---
 
@@ -875,6 +901,8 @@ Set Bonus: [Troubadour's Charisma](https://github.com/chronosacaria/MCDungeonsAr
 </ul>
 </details>
 
+Can be repaired with: Magenta Bolt of Fabric
+
 ---
 
 <h2 id="EvocationRobe">Evocation Robe</h2>
@@ -925,6 +953,8 @@ AD := Attack Damage
   <li>Gold Ingot x5</li>
 </ul>
 </details>
+
+Can be repaired with: Blue Bolt of Fabric
 
 ---
 
@@ -977,6 +1007,8 @@ AD := Attack Damage
 </ul>
 </details>
 
+Can be repaired with: Red Bolt of Fabric
+
 ---
 
 <h2 id="VerdantRobe">Verdant Robe</h2>
@@ -1027,6 +1059,8 @@ AD := Attack Damage
   <li>Upgrade Core - Verdant x3</li>
 </ul>
 </details>
+
+Can be repaired with: Green Bolt of Fabric
 
 ---
 
@@ -1093,6 +1127,8 @@ AD := Attack Damage
 </ul>
 </details>
 
+Can be repaired with: Leather
+
 ---
 
 <h2 id="GhostKindler">Ghost Kindler</h2>
@@ -1153,6 +1189,8 @@ AD := Attack Damage
   <li>Upgrade Core - Soul x4</li>
 </ul>
 </details>
+
+Can be repaired with: Blaze Powder
 
 ---
 
@@ -1225,6 +1263,8 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
 </ul>
 </details>
 
+Can be repaired with: Goat Pelt
+
 ---
 
 <h2 id="GrimArmor">Grim Armor</h2>
@@ -1286,6 +1326,8 @@ AD := Attack Damage
   <li>Leather x2</li>
 </ul>
 </details>
+
+Can be repaired with: Bone
 
 ---
 
@@ -1350,6 +1392,8 @@ Set Bonus: [Withered](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set
 </ul>
 </details>
 
+Can be repaired with: Bone
+
 ---
 
 <h2 id="GourdianArmor">Gourdian Armor</h2>
@@ -1413,6 +1457,8 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 </ul>
 </details>
 
+Can be repaired with: Black Bolt of Fabric
+
 ---
 
 <h2 id="GuardsArmor">Guard's Armor</h2>
@@ -1472,6 +1518,7 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
 
 ---
 
@@ -1532,6 +1579,8 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
+
 ---
 
 <h2 id="HuntersArmor">Hunter's Armor</h2>
@@ -1560,6 +1609,8 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
   <li>Arrow x1</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -1619,6 +1670,8 @@ Set Bonus: [Gourdian's Hatred](https://github.com/chronosacaria/MCDungeonsArmors
   <li>Upgrade Core - Archer x4</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -1680,6 +1733,7 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 </ul>
 </details>
 
+Can be repaired with: Red Bolt of Fabric
 
 ---
 
@@ -1741,6 +1795,8 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 </ul>
 </details>
 
+Can be repaired with: Cyan Bolt of Fabric
+
 ---
 
 <h2 id="MercenaryArmor">Mercenary Armor</h2>
@@ -1800,6 +1856,7 @@ Set Bonus: [Fire Resistance](https://github.com/chronosacaria/MCDungeonsArmors/w
 </ul>
 </details>
 
+Can be repaired with: Iron Plate
 
 ---
 
@@ -1862,6 +1919,7 @@ AD := Attack Damage
 </ul>
 </details>
 
+Can be repaired with: Iron Plate
 
 ---
 
@@ -1928,6 +1986,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 </ul>
 </details>
 
+Can be repaired with: Glut Charm
+
 ---
 
 <h2 id="RedMysteryArmor">Red Mystery Armor</h2>
@@ -1991,6 +2051,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
   <li>Iron Block x6</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Ingot
 
 ---
 
@@ -2056,6 +2118,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
+
 ---
 
 <h2 id="GreenMysteryArmor">Green Mystery Armor</h2>
@@ -2119,6 +2183,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
   <li>Iron Block x6</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Ingot
 
 ---
 
@@ -2184,6 +2250,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
+
 ---
 
 <h2 id="PurpleMysteryArmor">Purple Mystery Armor</h2>
@@ -2248,6 +2316,8 @@ Set Bonus: [Hunger, Hunger Pains](https://github.com/chronosacaria/MCDungeonsArm
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
+
 ---
 
 <h2 id="OcelotArmor">Ocelot Armor</h2>
@@ -2300,6 +2370,8 @@ Spd := Speed (Movement)
   <li>Ocelot Pelt x24</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -2366,6 +2438,7 @@ Set Bonus: [Sprinting, No Fall Damage](https://github.com/chronosacaria/MCDungeo
 </ul>
 </details>
 
+Can be repaired with: Leather
 
 ---
 
@@ -2425,6 +2498,7 @@ Set Bonus: [Slow Falling](https://github.com/chronosacaria/MCDungeonsArmors/wiki
 </ul>
 </details>
 
+Can be repaired with: Phantom Bones
 
 ---
 
@@ -2489,6 +2563,8 @@ Set Bonus: [Slow Falling, Frost Bite](https://github.com/chronosacaria/MCDungeon
 </ul>
 </details>
 
+Can be repaired with: Frost Crystal
+
 ---
 
 <h2 id="PiglinArmor">Piglin Armor</h2>
@@ -2550,6 +2626,7 @@ Set Bonus: [Slow Falling, Frost Bite](https://github.com/chronosacaria/MCDungeon
 </ul>
 </details>
 
+Can be repaired with: Leather
 
 ---
 
@@ -2612,6 +2689,8 @@ Set Bonus: [Piglin Fooling](https://github.com/chronosacaria/MCDungeonsArmors/wi
 </ul>
 </details>
 
+Can be repaired with: Gold Ingot
+
 ---
 
 <h2 id="PlateArmor">Plate Armor</h2>
@@ -2666,6 +2745,8 @@ Spd := Speed (Movement)
   <li>Iron Plate x24</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Plate
 
 ---
 
@@ -2729,6 +2810,8 @@ Spd := Speed (Movement)
   <li>Upgrade Core - Metal x4</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Plate
 
 ---
 
@@ -2795,6 +2878,8 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
 </ul>
 </details>
 
+Can be repaired with: Iron Plate
+
 ---
 
 <h2 id="ReinforcedMail">Reinforced Mail</h2>
@@ -2853,6 +2938,8 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
   <li>Iron Boots x1</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Plate
 
 ---
 
@@ -2913,6 +3000,8 @@ Set Bonus: [Cauldron's Overflow](https://github.com/chronosacaria/MCDungeonsArmo
 </ul>
 </details>
 
+Can be repaired with: Iron Plate
+
 ---
 
 <h2 id="ScaleMail">Scale Mail</h2>
@@ -2963,6 +3052,8 @@ AD := Attack Damage
   <li>Leather Boots x1</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Scale
 
 ---
 
@@ -3027,6 +3118,8 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 </ul>
 </details>
 
+Can be repaired with: Iron Scale
+
 ---
 
 <h2 id="ShulkerArmor">Shulker Armor</h2>
@@ -3083,6 +3176,8 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
   <li>Gold Ingot x1</li>
 </ul>
 </details>
+
+Can be repaired with: Shulker Shell
 
 ---
 
@@ -3147,6 +3242,8 @@ Set Bonus: [Levitation Immunity, Shulker Bullets](https://github.com/chronosacar
 </ul>
 </details>
 
+Can be repaired with: Shulker Shell
+
 ---
 
 <h2 id="SnowArmor">Snow Armor</h2>
@@ -3207,6 +3304,8 @@ Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/
   <li>Iron Boots x1</li>
 </ul>
 </details>
+
+Can be repaired with: Snow Block
 
 ---
 
@@ -3269,6 +3368,8 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 </ul>
 </details>
 
+Can be repaired with: Frost Crystal
+
 ---
 
 <h2 id="SoulRobe">Soul Robe</h2>
@@ -3327,6 +3428,8 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
   <li>Black Bolt of Fabric x3</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Ingot
 
 ---
 
@@ -3387,6 +3490,7 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
 </ul>
 </details>
 
+Can be repaired with: Iron Ingot
 
 ---
 
@@ -3449,6 +3553,8 @@ Set Bonus: [Fluid Freezing](https://github.com/chronosacaria/MCDungeonsArmors/wi
   <li>Blue Bolt of Fabric x10</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -3513,6 +3619,8 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
 </ul>
 </details>
 
+Can be repaired with: Leather
+
 ---
 
 <h2 id="SquidArmor">Squid Armor</h2>
@@ -3568,6 +3676,8 @@ Set Bonus: [Haste](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bo
   <li>Ink Sac x18</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -3630,6 +3740,8 @@ Set Bonus: [Water Breathing](https://github.com/chronosacaria/MCDungeonsArmors/w
 </ul>
 </details>
 
+Can be repaired with: Leather
+
 ---
 
 <h2 id="SweetTooth">Sweet Tooth</h2>
@@ -3689,6 +3801,8 @@ Set Bonus: [Water Breathing](https://github.com/chronosacaria/MCDungeonsArmors/w
   <li>Cake x19</li>
 </ul>
 </details>
+
+Can be repaired with: Cake
 
 ---
 
@@ -3755,6 +3869,8 @@ Set Bonus: [Enderman-like Teleportation](https://github.com/chronosacaria/MCDung
 </ul>
 </details>
 
+Can be repaired with: Purple Bolt of Fabric
+
 ---
 
 <h2 id="UnstableRobe">Unstable Robe</h2>
@@ -3816,6 +3932,8 @@ Set Bonus: [Controlled Teleportation, Enderman-like Teleportation](https://githu
 </ul>
 </details>
 
+Can be repaired with: Purple Bolt of Fabric
+
 ---
 
 <h2 id="ThiefArmor">Thief Armor</h2>
@@ -3873,6 +3991,8 @@ Set Bonus: [Invisibility](https://github.com/chronosacaria/MCDungeonsArmors/wiki
   <li>Iron Ingot x6</li>
 </ul>
 </details>
+
+Can be repaired with: Black Bolt of Fabric
 
 ---
 
@@ -3937,6 +4057,8 @@ Set Bonus: [Wall Climbing, Cobweb Walking](https://github.com/chronosacaria/MCDu
 </ul>
 </details>
 
+Can be repaired with: Black Bolt of Fabric
+
 ---
 
 <h2 id="TurtleArmor">Turtle Armor</h2>
@@ -3990,6 +4112,7 @@ Set Bonus: [Wall Climbing, Cobweb Walking](https://github.com/chronosacaria/MCDu
 </ul>
 </details>
 
+Can be repaired with: Scute
 
 ---
 
@@ -4052,6 +4175,7 @@ Set Bonus: [Nimble Turtle Resilience](https://github.com/chronosacaria/MCDungeon
 </ul>
 </details>
 
+Can be repaired with: Scute
 
 ---
 
@@ -4104,6 +4228,8 @@ Set Bonus: [Nimble Turtle Resilience](https://github.com/chronosacaria/MCDungeon
   <li>Leather x4</li>
 </ul>
 </details>
+
+Can be repaired with: Iron Scale
 
 ---
 
@@ -4159,6 +4285,8 @@ AS := Attack Speed
   <li>Wolf Pelt x24</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
 
@@ -4225,6 +4353,8 @@ Set Bonus: [Leader of the Pack](https://github.com/chronosacaria/MCDungeonsArmor
 </ul>
 </details>
 
+Can be repaired with: Leather
+
 ---
 
 <h2 id="FoxArmor">Fox Armor</h2>
@@ -4286,6 +4416,8 @@ AD := Attack Damage
 </ul>
 </details>
 
+Can be repaired with: Leather
+
 ---
 
 <h2 id="ArcticFoxArmor">Arctic Fox Armor</h2>
@@ -4346,5 +4478,7 @@ AD := Attack Damage
   <li>Arctic Fox Pelt x4</li>
 </ul>
 </details>
+
+Can be repaired with: Leather
 
 ---
