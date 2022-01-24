@@ -3446,7 +3446,7 @@ Can be repaired with: Iron Ingot
 <details>
 <summary>Souldancer Hood Recipe Item List</summary>
 <ul>
-  <li>Souldancer Hood x1</li>
+  <li>Soul Hood x1</li>
   <li>Upgrade Core - Soul x1</li>
 </ul>
 </details>
@@ -3455,7 +3455,7 @@ Can be repaired with: Iron Ingot
 <details>
 <summary>Souldancer Robe Recipe Item List</summary>
 <ul>
-  <li>Souldancer Robe x1</li>
+  <li>Soul Robe x1</li>
   <li>Upgrade Core - Soul x1</li>
 </ul>
 </details>
@@ -3464,7 +3464,7 @@ Can be repaired with: Iron Ingot
 <details>
 <summary>Souldancer Leggings Recipe Item List</summary>
 <ul>
-  <li>Souldancer Leggings x1</li>
+  <li>Soul Leggings x1</li>
   <li>Upgrade Core - Soul x1</li>
 </ul>
 </details>
@@ -3473,7 +3473,7 @@ Can be repaired with: Iron Ingot
 <details>
 <summary>Souldancer Belt Recipe Item List</summary>
 <ul>
-  <li>Souldancer Belt x1</li>
+  <li>Soul Belt x1</li>
   <li>Upgrade Core - Soul x1</li>
 </ul>
 </details>
@@ -3482,10 +3482,10 @@ Can be repaired with: Iron Ingot
 <details>
 <summary>Souldancer Robe Set Recipe Item List</summary>
 <ul>
-  <li>Souldancer Hood x1</li>
-  <li>Souldancer Robe x1</li>
-  <li>Souldancer Leggings x1</li>
-  <li>Souldancer Belt x1</li>
+  <li>Soul Hood x1</li>
+  <li>Soul Robe x1</li>
+  <li>Soul Leggings x1</li>
+  <li>Soul Belt x1</li>
   <li>Upgrade Core - Soul x4</li>
 </ul>
 </details>
