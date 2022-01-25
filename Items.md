@@ -502,6 +502,7 @@ Iron Scale
 # Mob Drops
 
 ## Fox Pelts
+
 * ![Fox Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/fox_pelt.png?raw=true)
 Fox Pelt
   * 25% chance drop from Foxes
@@ -516,6 +517,7 @@ Arctic Fox Pelt
 ---
 
 ## Goat Pelt
+
 * ![Goat Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/goat_pelt.png?raw=true)
 Goat Pelt
   * 50% chance drop from Goats
@@ -525,6 +527,7 @@ Goat Pelt
 ---
   
 ## Ocelot Pelts
+
 * ![Ocelot Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/ocelot_pelt.png?raw=true)
 Ocelot Pelt
   * 35% chance drop from Ocelots
@@ -539,6 +542,7 @@ Black Ocelot Pelt
 ---
 
 ## Phantom Parts
+
 * ![Phantom Bones Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/phantom_bones.png?raw=true)
 Phantom Bones
   * 35% chance drop from Phantoms
@@ -563,6 +567,7 @@ Skeleton Skull
 ---
 
 ## Wolf Pelts
+
 * ![Wolf Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/wolf_pelt.png?raw=true)
 Wolf Pelt
   * 25% chance drop from Wolves
