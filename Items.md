@@ -508,11 +508,13 @@ Fox Pelt
   * 25% chance drop from Foxes
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 16 emeralds up to 1 time
 * ![Arctic Fox Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/fox_pelt_arctic.png?raw=true)
 Arctic Fox Pelt
   * 10% chance drop from Foxes
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 24 emeralds up to 1 time
 
 ---
 
@@ -523,6 +525,7 @@ Goat Pelt
   * 50% chance drop from Goats
   * Max drop is two, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 16 emeralds up to 4 times
 
 ---
   
@@ -533,11 +536,13 @@ Ocelot Pelt
   * 35% chance drop from Ocelots
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 16 emeralds up to 4 times
 * ![Black Ocelot Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/ocelot_pelt_black.png?raw=true)
 Black Ocelot Pelt
   * 20% chance drop from Ocelots
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 24 emeralds up to 1 time
 
 ---
 
@@ -573,11 +578,13 @@ Wolf Pelt
   * 25% chance drop from Wolves
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 16 emeralds up to 4 times
 * ![Black Wolf Pelt Image](https://github.com/chronosacaria/MCDungeonsArmors/blob/1.18/src/main/resources/assets/mcda/textures/item/wolf_pelt_black.png?raw=true)
 Black Wolf Pelt
   * 8% chance drop from Wolves
   * Max drop is one, but can be changed in the config
   * Looting does not affect the amount received
+  * Wandering Trader has this as a trade for 24 emeralds up to 1 time
 
 ---
 
