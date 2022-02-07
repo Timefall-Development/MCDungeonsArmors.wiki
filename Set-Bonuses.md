@@ -16,6 +16,7 @@
 | Living Vines Armor         | Fire Resistance                            |
 | Sprout Armor               | Fire Resistance                            |
 | Hungry Horror              | Hunger , Hunger Pains                      |
+| Mystery Armor              | Mystery Effects                            |
 | Shadow Walker              | Sprinting , No Fall Damage                 |
 | Phantom Armor              | Slow Falling                               |
 | Frost Bite                 | Slow Falling, Frost Bite                   |
@@ -237,6 +238,58 @@ if(foodLevel <= 18){
   }
 }
 ```
+
+---
+
+<h2 id="MysteryArmorBonus">Mystery Armor</h2>
+
+  ### Mystery Effect
+
+  * Gain a random effect from the list of the corresponding color.
+    * This is done through nbt.
+      * By default, both nbt's are created when the armor piece is crafted or generated as loot in a loot table.
+      * Each armor is assigned a "dominance" nbt integer. The highest dominance equipped dictates the effect that takes place.
+      * Each armor is assigned a random effect from their list. The number is the index of the effect that is used.
+  * White Mystery Armor's pool is all other colors' pools combined.
+  * In order to gain the effects for the respective color, a single color's full set must be equipped.
+
+  #### Effect Lists
+
+  * Note: MYSTERY_EFFECTS is tied to the config that disables the abilities and is not an actual effect.
+  * The "mystery_effect" nbt on Red Mystery Armor is not going to match up with the White Mystery Armor.
+    * For example: Red Mystery Armor with "mystery_effect = 4" is LEADER_OF_THE_PACK but White Mystery Armor with the same nbt is GHOST_KINDLING.
+
+```Java
+public static final List<ArmorEffectID> ARMOR_EFFECT_ID_LIST =
+  List.of(MYSTERY_EFFECTS, CURIOUS_TELEPORTATION, FIRE_RESISTANCE, FLUID_FREEZING, FROST_BITE_EFFECT,
+      GHOST_KINDLING, GOURDIANS_HATRED, HASTE, HERO_OF_THE_VILLAGE, INVISIBILITY, LEADER_OF_THE_PACK,
+      LUCK, NIMBLE_TURTLE_EFFECTS, NO_FALL_DAMAGE, RENEGADES_RUSH, SHULKER_LIKE, SLOW_FALLING,
+      SPIDER_CLIMBING, SPRINTING, STALWART_BULWARK, SYLVAN_PRESENCE, WATER_BREATHING, WEB_WALKING,
+      WITHERED, GHOST_KINDLER_TRAIL);
+
+public static final List<ArmorEffectID> RED_ARMOR_EFFECT_ID_LIST =
+  List.of(MYSTERY_EFFECTS, FIRE_RESISTANCE, GHOST_KINDLING, GOURDIANS_HATRED, LEADER_OF_THE_PACK,
+      RENEGADES_RUSH,STALWART_BULWARK, WITHERED, GHOST_KINDLER_TRAIL);
+
+public static final List<ArmorEffectID> GREEN_ARMOR_EFFECT_ID_LIST =
+  List.of(MYSTERY_EFFECTS, HASTE, HERO_OF_THE_VILLAGE, LUCK, NO_FALL_DAMAGE, SYLVAN_PRESENCE);
+
+public static final List<ArmorEffectID> BLUE_ARMOR_EFFECT_ID_LIST =
+  List.of(MYSTERY_EFFECTS, FLUID_FREEZING, FROST_BITE_EFFECT, NIMBLE_TURTLE_EFFECTS, SLOW_FALLING, WATER_BREATHING);
+
+public static final List<ArmorEffectID> PURPLE_ARMOR_EFFECT_ID_LIST =
+  List.of(MYSTERY_EFFECTS, CURIOUS_TELEPORTATION, INVISIBILITY, SHULKER_LIKE, SPIDER_CLIMBING,
+      SOULDANCER_GRACE, SPRINTING, WEB_WALKING);
+```
+
+  #### Configs
+
+  * MYSTERY_EFFECTS_ON_CRAFTING
+    * Controls if the armors are given the nbt when crafted.
+    * Note that even with this disabled, as long as the player is wearing one piece that does have the nbt, they will receive the effect.
+  * Mystery Effects
+    * Controls if the armors do anything.
+    * By disabling this config, nbt will still be assigned but will not result in any effect with the armor.
 
 ---
 
