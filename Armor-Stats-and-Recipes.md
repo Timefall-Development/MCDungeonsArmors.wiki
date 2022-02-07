@@ -2000,6 +2000,8 @@ Can be repaired with: Glut Charm
 | Boots                | 3 (1.5)              | None                 |
 | Total                | 20 (6)               | None                 |
 
+Set Bonus: [Mystery Effects](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#MysteryArmorBonus "Link to Mystery Armor Set Bonus Description")
+
 <details>
 <summary>Red Mystery Helmet Recipe Item List</summary>
 <ul>
@@ -2066,8 +2068,10 @@ Can be repaired with: Iron Ingot
 | Boots                | 3 (1.5)              | None                 |
 | Total                | 20 (6)               | None                 |
 
+Set Bonus: [Mystery Effects](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#MysteryArmorBonus "Link to Mystery Armor Set Bonus Description")
+
 <details>
-<summary>Whit Mystery Helmet Recipe Item List</summary>
+<summary>White Mystery Helmet Recipe Item List</summary>
 <ul>
   <li>Iron Ingot x2</li>
   <li>Quartz Gem x1</li>
@@ -2131,6 +2135,8 @@ Can be repaired with: Iron Ingot
 | Leggings             | 6 (1.5)              | None                 |
 | Boots                | 3 (1.5)              | None                 |
 | Total                | 20 (6)               | None                 |
+
+Set Bonus: [Mystery Effects](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#MysteryArmorBonus "Link to Mystery Armor Set Bonus Description")
 
 <details>
 <summary>Green Mystery Helmet Recipe Item List</summary>
@@ -2198,6 +2204,8 @@ Can be repaired with: Iron Ingot
 | Boots                | 3 (1.5)              | None                 |
 | Total                | 20 (6)               | None                 |
 
+Set Bonus: [Mystery Effects](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#MysteryArmorBonus "Link to Mystery Armor Set Bonus Description")
+
 <details>
 <summary>Blue Mystery Helmet Recipe Item List</summary>
 <ul>
@@ -2263,6 +2271,8 @@ Can be repaired with: Iron Ingot
 | Leggings             | 6 (1.5)              | None                 |
 | Boots                | 3 (1.5)              | None                 |
 | Total                | 20 (6)               | None                 |
+
+Set Bonus: [Mystery Effects](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#MysteryArmorBonus "Link to Mystery Armor Set Bonus Description")
 
 <details>
 <summary>Purple Mystery Helmet Recipe Item List</summary>
