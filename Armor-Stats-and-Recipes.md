@@ -60,6 +60,8 @@ Can be repaired with: Black Bolt of Fabric
 
 AD := Attack Damage
 
+Set Bonus: [Splendid AOE](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SplendidRobeBonus "Link to Splendid Robe Set Bonus Description")
+
 <details>
 <summary>Splendid Robe Recipe Item List</summary>
 <ul>
@@ -102,6 +104,8 @@ Can be repaired with: Purple Bolt of Fabric
 | Total                | 13 (0)               | +15% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Buzzy Hive](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#BeenestArmorBonus "Link to Beenest Armor Set Bonus Description")
 
 <details>
 <summary>Beenest Helmet Recipe Item List</summary>
@@ -162,6 +166,8 @@ Can be repaired with: Honeycomb
 | Total                | 15 (0)               | +15% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Buzzy Hive](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#BeehiveArmorBonus "Link to Beehive Armor Set Bonus Description")
 
 <details>
 <summary>Beehive Helmet Recipe Item List</summary>
@@ -227,6 +233,11 @@ Can be repaired with: Honeycomb
 AD := Attack Damage
 
 No Recipe
+
+Can alternatively be obtained by trading with Master Armorers.
+ * Master Armorers are the villagers with the blast furnace at their highest level.
+ * It is possible for the armorer to have more than one piece for trade.
+ * Undiscounted, each individual piece costs 64 emeralds.
 
 Can be repaired with: Netherite Scrap
 
@@ -382,7 +393,7 @@ Can be repaired with: Leather
 | Boots                | 2 (0)                | None                 |
 | Total                | 15 (0)               | None                 |
 
-Set Bonus: [Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#RuggedClimbingGearBonus "Link to Rugged Climbing Gear Set Bonus Description")
+Set Bonus: [Rugged Climbing, Lightfooted](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#RuggedClimbingGearBonus "Link to Rugged Climbing Gear Set Bonus Description")
 <details>
 <summary>Rugged Climbing Gear Hood Recipe Item List</summary>
 <ul>
@@ -773,7 +784,7 @@ Can be repaired with: Emerald
 
 AS := Attack Speed
 
-Set Bonus: [Hero of the Village](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GildedGloryBonus "Link to Gilded Glory Set Bonus Description")
+Set Bonus: [HOTV, Gilded Totem, Gilded Damage, False Idol](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GildedGloryBonus "Link to Gilded Glory Set Bonus Description")
 
 <details>
 <summary>Gilded Glory Helmet Recipe Item List</summary>
@@ -970,6 +981,8 @@ Can be repaired with: Blue Bolt of Fabric
 
 AD := Attack Damage
 
+Set Bonus: [Ember Jump](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#EmberRobeBonus "Link to Ember Robe Set Bonus Description")
+
 <details>
 <summary>Ember Hat Recipe Item List</summary>
 <ul>
@@ -1022,6 +1035,8 @@ Can be repaired with: Red Bolt of Fabric
 | Total                | 7 (0)                | +15% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Sylvan Presence](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#VerdantRobeBonus "Link to Verdant Robe Set Bonus Description")
 
 <details>
 <summary>Verdant Hat Recipe Item List</summary>
@@ -1142,6 +1157,8 @@ Can be repaired with: Leather
 | Total                | 15 (0)               | +15% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Ghost Kindling, Ghost Kindler Trail](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#GhostKindlerBonus "Link to Ghost Kindler Set Bonus Description")
 
 <details>
 <summary>Ghost Kindler Helmet Recipe Item List</summary>
@@ -1532,6 +1549,8 @@ Can be repaired with: Iron Ingot
 | Boots                | 3 (2)                | None                 |
 | Total                | 18 (8)               | None                 |
 
+Set Bonus: [Curious Teleportaion](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#CuriousArmorBonus "Link to Curious Armor Set Bonus Description")
+
 <details>
 <summary>Curious Helmet Recipe Item List</summary>
 <ul>
@@ -1623,6 +1642,8 @@ Can be repaired with: Leather
 | Leggings             | 4 (0)                | None                 |
 | Boots                | 2 (0)                | None                 |
 | Total                | 14 (0)               | None                 |
+
+Set Bonus: [Archer's Prowess](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#ArchersArmorBonus "Link to Archer's Armor Set Bonus Description")
 
 <details>
 <summary>Archer's Hood Recipe Item List</summary>
@@ -1871,6 +1892,8 @@ Can be repaired with: Iron Plate
 | Total                | 17 (7)               | +20% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Renegade's Rush](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#RenegadeArmorBonus "Link to Renegade Armor Set Bonus Description")
 
 <details>
 <summary>Renegade Helmet Recipe Item List</summary>
@@ -2963,6 +2986,8 @@ Can be repaired with: Iron Plate
 | Boots                | 3 (1)                | None                 |
 | Total                | 18 (4)               | None                 |
 
+Set Bonus: [Stalwart Bulwark](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#StalwartArmorBonus "Link to Stalwart Armor Set Bonus Description")
+
 <details>
 <summary>Stalwart Helmet Recipe Item List</summary>
 <ul>
@@ -3452,6 +3477,8 @@ Can be repaired with: Iron Ingot
 | Leggings             | 5 (2)                | None                 |
 | Boots                | 2 (2)                | None                 |
 | Total                | 15 (8)               | None                 |
+
+Set Bonus: [Souldancer's Grace, Souldancer Experience](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#SouldancerRobeBonus "Link to Souldancer Robe Set Bonus Description")
 
 <details>
 <summary>Souldancer Hood Recipe Item List</summary>
@@ -4379,6 +4406,8 @@ Can be repaired with: Leather
 
 AD := Attack Damage
 
+Set Bonus: [Sweet Berry Bush Walking, Fox's Pounce](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#FoxArmorBonus "Link to Fox Armor Set Bonus Description")
+
 <details>
 <summary>Fox Hood Recipe Item List</summary>
 <ul>
@@ -4441,6 +4470,8 @@ Can be repaired with: Leather
 | Total                | 14 (0)               | +10% AD              |
 
 AD := Attack Damage
+
+Set Bonus: [Sweet Berry Bush Walking, Fox's Pounce, Arctic High Ground, Sweet Berry Speed](https://github.com/chronosacaria/MCDungeonsArmors/wiki/Set-Bonuses#ArcticFoxArmorBonus "Link to Arctic Fox Armor Set Bonus Description")
 
 <details>
 <summary>Arctic Fox Hood Recipe Item List</summary>
