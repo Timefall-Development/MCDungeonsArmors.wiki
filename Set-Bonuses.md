@@ -4,17 +4,27 @@
 
 |        **Armor Set**       |                 **Effect**                 |
 |:--------------------------:|:------------------------------------------:|
+| Splendid Robe              | Splendid AOE                               |
+| Beenest Armor              | Buzzy Hive                                 |
+| Beehive Armor              | Buzzy Hive                                 |
 | Hero's Armor               | Hero of the Village                        |
-| Rugged Climbing Gear       | Lightfooted                                |
+| Rugged Climbing Gear       | Rugged Climbing, Lightfooted               |
 | Titan's Shroud             | Titan's Shroud                             |
 | Opulent Armor              | Luck                                       |
-| Gilded Glory               | Hero of the Village                        |
+| Gilded Glory               | Hero of the Village, Gilded Totem          |
+| Gilded Glory (cont.)       | Gilded Damage, False Idol                  |
 | Troubadour                 | Troubadour's Charisma                      |
+| Ember Robe                 | Ember Jump                                 |
+| Verdant Robe               | Sylvan Presence                            |
+| Ghost Kindler              | Ghost Kindling , Ghost Kindler Trail       |
 | Goat Gear                  | Lightfooted                                |
 | Wither Armor               | Withered                                   |
 | Gourdian Armor             | Gourdian's Hatred                          |
+| Curious Armor              | Curious Teleportation                      |
+| Archer's Armor             | Archer's Prowess                           |
 | Living Vines Armor         | Fire Resistance                            |
 | Sprout Armor               | Fire Resistance                            |
+| Renegade Armor             | Renegade's Rush                            |
 | Hungry Horror              | Hunger , Hunger Pains                      |
 | Mystery Armor              | Mystery Effects                            |
 | Shadow Walker              | Sprinting , No Fall Damage                 |
@@ -22,10 +32,12 @@
 | Frost Bite                 | Slow Falling, Frost Bite                   |
 | Golden Piglin Armor        | Piglin Fooling                             |
 | Cauldron Armor             | Cauldron's Overflow                        |
+| Stalwart Armor             | Stalwart Bulwark                           |
 | Highland Armor             | Haste                                      |
 | Sturdy Shulker Armor       | Levitation Immunity , Shulker Bullets      |
 | Snow Armor                 | Lightfooted                                |
 | Frost Armor                | Fluid Freezing                             |
+| Souldancer Robe            | Souldancer's Grace, Souldancer Experience  |
 | Cave Crawler               | Haste                                      |
 | Glow Squid Armor           | Water Breathing                            |
 | Teleportation Robe         | Enderman-like (EL) Teleportation           |
@@ -34,10 +46,90 @@
 | Spider Armor               | Wall Climbing , Cobweb Walking             |
 | Nimble Turtle Armor        | Nimble Turtle Resilience                   |
 | Black Wolf Armor           | Leader of the Pack                         |
+| Fox Armor                  | Sweet Berry Bush Walking, Fox's Pounce     |
+| Arctic Fox Armor           | Sweet Berry Bush Walking, Fox's Pounce     |
+| Arctic Fox Armor (cont.)   | Arctic High Ground, Sweet Berry Speed      |
 
 ---
 
 # Details 
+
+<h2 id="SplendidRobeBonus">Splendid Robe</h2>
+
+  ### Splendid AOE
+
+  * Whenever the user strikes a target with a non-projectile, vexes attack nearby monsters.
+  * This happens on a 30% chance.
+  * The damage to be done is based on the attribute damage of the mainhand of the user.
+  * The user's hand must not be empty.
+  * Illagers take 1.5x damage from this effect.
+  * The entity struck that allowed for this ability to trigger is not affected by the ability.
+  * The ability has an effective range of 6 blocks.
+
+```Java
+for (LivingEntity nearbyEntity : AOEHelper.getAoeTargets(target, livingEntity, 6.0f)){
+    float damageToBeDone = (float) livingEntity.getAttributeValue(EntityAttributes.GENERIC_ATTACK_DAMAGE);
+    if (nearbyEntity instanceof IllagerEntity){
+        damageToBeDone = damageToBeDone * 1.5f;
+    }
+    if (nearbyEntity instanceof Monster && nearbyEntity != target){
+        nearbyEntity.damage(DamageSource.GENERIC, damageToBeDone);
+        CleanlinessHelper.playCenteredSound(nearbyEntity, SoundEvents.ENTITY_VEX_CHARGE, 1f, 1f);
+        AOEHelper.addParticlesToBlock((ServerWorld) nearbyEntity.world, nearbyEntity.getBlockPos(), ParticleTypes.ENCHANTED_HIT);
+    }
+}
+```
+---
+
+<h2 id="BeenestArmorBonus">Beenest Armor</h2>
+
+  ### Buzzy Hive
+
+  * When the user takes damage, summon a bee that will attack the user's attacker.
+  * If the bee does not detect an attacker, it will search for what the wearer is attacking.
+  * The bee is identical to bees in vanilla Minecraft for all intense and purposes.
+  * The bee as consequence will lose its stinger but not despawn immediately. Rather it will just fly around without its stinger.
+  * In order to spawn the bee, the wearer must be taking damage from a living entity and the damage must be greater than 0.
+  * The bee has a 10% chance to spawn.
+  * There is no limit on how many bees you may spawn and there is no time restriction.
+
+```Java
+if (percentToOccur(beeSummonChance)) {
+    World world = targetedEntity.getEntityWorld();
+    SummonedBeeEntity summonedBeeEntity = summonedBee.create(world);
+    if (summonedBeeEntity != null) {
+        summonedBeeEntity.setSummoner(targetedEntity);
+        summonedBeeEntity.refreshPositionAndAngles(targetedEntity.getX(), targetedEntity.getY() + 1, targetedEntity.getZ(), 0, 0);
+        world.spawnEntity(summonedBeeEntity);
+    }
+}
+```
+---
+
+<h2 id="BeehiveArmorBonus">Beehive Armor</h2>
+
+  ### Buzzy Hive
+
+  * When the user takes damage, summon a bee that will attack the user's attacker.
+  * If the bee does not detect an attacker, it will search for what the wearer is attacking.
+  * The bee is identical to bees in vanilla Minecraft for all intense and purposes.
+  * The bee as consequence will lose its stinger but not despawn immediately. Rather it will just fly around without its stinger.
+  * In order to spawn the bee, the wearer must be taking damage from a living entity and the damage must be greater than 0.
+  * The bee has a 30% chance to spawn.
+  * There is no limit on how many bees you may spawn and there is no time restriction.
+
+```Java
+if (percentToOccur(beeSummonChance)) {
+    World world = targetedEntity.getEntityWorld();
+    SummonedBeeEntity summonedBeeEntity = summonedBee.create(world);
+    if (summonedBeeEntity != null) {
+        summonedBeeEntity.setSummoner(targetedEntity);
+        summonedBeeEntity.refreshPositionAndAngles(targetedEntity.getX(), targetedEntity.getY() + 1, targetedEntity.getZ(), 0, 0);
+        world.spawnEntity(summonedBeeEntity);
+    }
+}
+```
+---
 
 <h2 id="HerosArmorBonus">Hero's Armor</h2>
 
@@ -48,6 +140,35 @@
 ---
 
 <h2 id="RuggedClimbingGearBonus">Rugged Climbing Gear</h2>
+
+  ### Rugged Climbing
+
+  * Can climb walls and stick on them.
+  * Vertical ascension is at half the rate of a ladder and horizontal movement speed is divided by 3.5.
+  * Sneaking allows the player to cancel vertical movement on a wall.
+
+```Java
+// If Statement provided by Apace100; Thanks, Apace!
+if (mcdaBoundingBox(playerEntity, 0.01f)
+        || mcdaBoundingBox(playerEntity, -0.01f)) {
+    playerEntity.setOnGround(true);
+    playerEntity.onLanding();
+    double f = 0.1D;
+    double x = MathHelper.clamp(playerEntity.getVelocity().x, -f, f);
+    double z = MathHelper.clamp(playerEntity.getVelocity().z, -f, f);
+    double y = Math.max(playerEntity.getVelocity().y, -f);
+    if (y < 0.0D && !playerEntity.getBlockStateAtPos().isOf(Blocks.SCAFFOLDING) && playerEntity.isSneaking()) {
+        y = 0.0D;
+    } else if (playerEntity.horizontalCollision
+            && !playerEntity.getBlockStateAtPos().isOf(Blocks.SCAFFOLDING)
+            && !playerEntity.getBlockStateAtPos().isOf(Blocks.VINE)) {
+        x /= 3.5D;
+        y = f/2;
+        z /= 3.5D;
+    }
+    playerEntity.setVelocity(x, y, z);
+    return true;
+```
 
   ### Lightfooted
 
@@ -106,6 +227,41 @@ target.addStatusEffect(new StatusEffectInstance(titanStatusEffect, 60, 0));
   ### Hero of the Village
 
   * Gain the "Hero of the Village" status effect. The status effect functions identically to vanilla Minecraft.
+  * The wearer only gains the effect if they already had it.
+  * This just means that with this armor, HOTV infinitely refreshes its cooldown.
+
+  ### Gilded Totem
+
+  * If the wearer would die, instead reduce the durability of the highest durability piece of the set equipped by 50%.
+  * If there is no piece above 50%, the highest durability piece breaks instead.
+  * This takes place before totem of undying would happen.
+  * This only takes effect if the wearer had HOTV at time of death.
+  * This effect functions identically to Totems of Undying, including the clearing of all status effects.
+
+```Java
+int index = mcdaFindHighestDurabilityEquipment(livingEntity);
+EquipmentSlot equipmentSlot = switch (index) {
+    case 0 -> EquipmentSlot.FEET;
+    case 1 -> EquipmentSlot.LEGS;
+    case 2 -> EquipmentSlot.CHEST;
+    case 3 -> EquipmentSlot.HEAD;
+    // Never reached but make Java happy
+    default -> throw new IllegalStateException("Unexpected value: " + index);
+};
+mcdaDamageEquipment(livingEntity,equipmentSlot, 0.5f);
+return true;
+```
+
+  ### Gilded Damage
+
+  * The wearer deals an additional 50% of the user's weapon attribute value to Illagers.
+  * This only takes effect if the user has HOTV.
+
+  ### False Idol
+
+  * Gain the "Hero of the Village" status effect. The status effect functions identically to vanilla Minecraft.
+  * This is achieved by right clicking to use emeralds when the user has at least 10 emeralds in their hand stack.
+  * This will consume 10 emeralds and reward the user with HOTV.
 
 ---
 
@@ -125,6 +281,84 @@ if (instance.getEffectType().getCategory().equals(StatusEffectCategory.BENEFICIA
 } else if (instance.getEffectType().getCategory().equals(StatusEffectCategory.HARMFUL)){
   // Negative Effect
   interceptedDuration = instance.getDuration() / 2;
+}
+```
+---
+
+<h2 id="EmberRobeBonus">Ember Robe</h2>
+
+  ### Ember Jump
+
+  * Ignite all monsters within 6 blocks of the user.
+  * Activate this effect by jumping while sneaking.
+  * Although there is technically no cooldown, spamming the use of this ability will cause the armors' durability to degrade rapidly.
+  * Permit a 2 second break between each use to prevent losing durability.
+  * The ignited monsters are set on fire for 5 seconds.
+
+```Java
+for (LivingEntity nearbyEntity : AOEHelper.getAoeTargets(livingEntity, livingEntity, 6.0f)) {
+  if (nearbyEntity instanceof Monster){
+      nearbyEntity.setOnFireFor(5);
+      playFireSound = true;
+  }
+}
+if (playFireSound) {
+    if (mcdaCooldownCheck(livingEntity, 40))
+        mcdaRandomArmorDamage(livingEntity, 0.10f, 3, true);
+    CleanlinessHelper.playCenteredSound(livingEntity, SoundEvents.ENTITY_BLAZE_SHOOT, 1f, 1f);
+}
+```
+
+---
+
+<h2 id="VerdantRobeBonus">Verdant Robe</h2>
+
+  ### Sylvan Presence
+
+  * When the user is sneaking, nearby crops are fertilized.
+  * The user may move during this.
+  * Every second if the wearer is sneaking the armor attempts to fertilize nearby crops.
+  * Fertilization mimics the use of bone meal.
+  * The effect only occurs up to 3 blocks away from the user.
+
+```Java
+if (fertilizable.isFertilizable(world, blockPos2, checkstate, world.isClient)) {
+  if (world instanceof ServerWorld) {
+      if (fertilizable.canGrow(world, world.random, blockPos2, checkstate)) {
+          fertilizable.grow((ServerWorld) world, world.random, blockPos2, checkstate);
+          AOEHelper.addParticlesToBlock((ServerWorld) world, blockPos2,
+                  ParticleTypes.HAPPY_VILLAGER);
+      }
+  }
+```
+---
+
+<h2 id="GhostKindlerBonus">Ghost Kindler</h2>
+
+  ### Ghost Kindling
+
+  * When the user hits a living entity, the target is set ablaze.
+  * The user must not have an empty main hand. Anything in the mainhand will allow this ability to function.
+  * The target is set on fire for 4 seconds.
+  * This is functionally equivalent to fire aspect.
+
+  ### Ghost Kindler Trail
+
+  * While moving, any Monster entities that are within 3 blocks behind you will be set ablaze.
+  * The targets are set on fire for 5 seconds.
+  * This is functionally the same as the fire trail enchantment but it only affects entities.
+
+```Java
+for (LivingEntity nearbyEntity : AOEHelper.getAoeTargets(playerEntity, playerEntity, 3.0f)){
+    if (nearbyEntity instanceof Monster){
+        if (blockPos.offset(playerEntity.getMovementDirection().
+        getOpposite()).isWithinDistance(nearbyEntity.getPos(), 3)) {
+
+            nearbyEntity.setOnFireFor(5);
+            AOEHelper.addParticlesToBlock((ServerWorld) playerEntity.world, 
+                playerEntity.getBlockPos(), ParticleTypes.FLAME);
+        }
+    }
 }
 ```
 ---
@@ -179,6 +413,40 @@ StatusEffectInstance strength = new StatusEffectInstance(StatusEffects.STRENGTH,
 
 ---
 
+<h2 id="CuriousArmorBonus">Curious Armor</h2>
+
+  ### Curious Teleportation
+
+  * When the user takes damage, there is a chance to teleport either the user, or the attacker.
+  * The chance for a curious teleportation to occur is 10%. 
+  * Then if is a 50% chance for the teleported entity to be the user. If the user is not teleported for the curious teleportation, the attacker is.
+  * The teleportation method is the same as the teleportation robe's teleportation.
+  * Finds a random safe location to teleport within 16 blocks of the wearer.
+  * After a location is found, the wearer stops riding anything (horse, minecart, boat, etc.) they were riding if they were, then teleports to that location.
+  * A location is considered safe if there is enough room for the wearer without suffocation or collision and is not a fluid. The wearer will always be teleported on top of a solid block.
+
+```Java
+float teleportationRand = playerEntity.getRandom().nextFloat();
+if (teleportationRand <= 0.1F) {
+    if (playerEntity.getRandom().nextBoolean())
+        endermanLikeTeleportEffect(playerEntity);
+    else
+        endermanLikeTeleportEffect(target);
+}
+```
+
+---
+
+<h2 id="ArchersArmorBonus">Archer's Armor</h2>
+
+  ### Archer's Prowess
+
+  * Persistent Projectile Entities owned by the user receive a 1.5x damage multiplier.
+  * The most common PPE is an arrow, and that will be the primary use of this armor.
+  * If for some reason, the entire set is not equipped when the arrow strikes its target, the arrow will deal normal damage.
+
+---
+
 <h2 id="LivingVinesArmorBonus">Living Vines Armor</h2>
 
   ### Fire Resistance
@@ -196,6 +464,23 @@ StatusEffectInstance strength = new StatusEffectInstance(StatusEffects.STRENGTH,
   * Gain the "Fire Resistance" status effect. The status effect functions identically to vanilla Minecraft.
   * Disable the fire particle overlay that is displayed when on fire or when in lava.
   * Functionally identical to Living Vines Armor.
+
+---
+
+<h2 id="RenegadeArmorBonus">Renegade Armor</h2>
+
+  ### Renegade's Rush
+
+  * Gain the "Strength III" status effect while sprinting. The status effect functions identically to vanilla Minecraft.
+  * This does not take any effect if the user somehow gains a strength effect of greater or equal magnitude.
+
+```Java
+if (playerEntity.isSprinting()) {
+    StatusEffectInstance strength = 
+        new StatusEffectInstance(StatusEffects.STRENGTH, 42, 2, false, false);
+    playerEntity.addStatusEffect(strength);
+}
+```
 
 ---
 
@@ -388,6 +673,16 @@ if (amount != 0.0F) {
 ```
 ---
 
+<h2 id="StalwartArmorBonus">Stalwart Armor</h2>
+
+  ### Stalwart Bulwark
+
+  * If the wearer would take knockback while sneaking, negate it.
+  * While sneaking, gain the "Resistance" status effect. The status effect functions identically to vanilla Minecraft.
+  * This is "Resistance I" (Resistance 1) which is the lowest level of resistance.
+
+---
+
 <h2 id="HighlandArmorBonus">Highland Armor</h2>
 
   ### Haste
@@ -497,6 +792,22 @@ if (playerEntity.isOnGround()) {
               (blockPos2, Blocks.CRYING_OBSIDIAN,
               MathHelper.nextInt(playerEntity.getRandom(), 60, 120));
 ```
+---
+
+<h2 id="SouldancerRobeBonus">Souldancer Robe</h2>
+
+  ### Souldancer's Grace
+
+  * Dodge an attack, then gain the "Speed I" status effect while under water. The status effect functions identically to vanilla Minecraft.
+  * Attacks that can be dodged are any attack from a living entity or a projectile.
+  * Dodging an attack means that damage and knockback is canceled.
+  * There is a 30% chance to dodge any given attack.
+  * The speed lasts for 2.1 seconds.
+
+  ### Souldancer Experience
+
+  * The wearer receives 1.5x experience from experience orbs.
+
 ---
 
 <h2 id="CaveCrawlerBonus">Cave Crawler</h2>
@@ -690,3 +1001,93 @@ if (petOwnerUUID != null) {
   }
 }
 ```
+
+<h2 id="FoxArmorBonus">Fox Armor</h2>
+
+  ### Sweet Berry Bush Walking
+
+  * The wearer is uninterrupted by sweet berry bushes.
+  * No damage is taken and movement speed is not reduced.
+  * Armor does not lose durability as a result of this.
+
+  ### Fox's Pounce
+
+  * The wearer will pounce at a nearby enemy.
+  * The "pounce" is just a forced jump.
+  * There is no direct benefit from this ability, it is mostly for flavor.
+  * The enemy must be within 6 blocks for this to work.
+  * The pounce is initiated by swinging at the intended pounce target while sneaking.
+  * The wearer must be on the ground in order to pounce.
+  * The current algorithm for this is not great and will be improved in the future with better raycasting or OBB's.
+
+```Java
+LivingEntity target = playerEntity.getEntityWorld().getClosestEntity(
+        AbilityHelper.getPotentialPounceTargets(playerEntity, 6.0f),
+        TargetPredicate.DEFAULT,
+        playerEntity,
+        playerEntity.getX(),
+        playerEntity.getY(),
+        playerEntity.getZ());
+if (target == null) return;
+// TODO Look into changing out brute force box to EntityDimensions#getBoxAt?
+if (mcdaCanTargetEntity(playerEntity, target)){
+    Vec3d vecHorTargetDist = new Vec3d((target.getX() - playerEntity.getX()),
+            (target.getY() - playerEntity.getY()),(target.getZ() - playerEntity.getZ()));
+    Vec3d vecVelHorTargetDist = vecHorTargetDist.normalize().multiply(vecHorTargetDist.horizontalLength()/6);
+    playerEntity.setVelocity(vecVelHorTargetDist.x + target.getVelocity().x, 0.8,
+            vecVelHorTargetDist.z + target.getVelocity().z);
+    // Thanks Apace!
+    playerEntity.velocityModified = true;
+    // Somehow make the player model move like the fox does?
+}
+```
+---
+
+<h2 id="ArcticFoxArmorBonus">Arctic Fox Armor</h2>
+
+  ### Sweet Berry Bush Walking
+
+  * The wearer is uninterrupted by sweet berry bushes.
+  * No damage is taken and movement speed is not reduced.
+  * Armor does not lose durability as a result of this.
+
+  ### Fox's Pounce
+
+  * The wearer will pounce at a nearby enemy.
+  * The "pounce" is just a forced jump.
+  * There is no direct benefit from this ability, it is mostly for flavor.
+  * The enemy must be within 6 blocks for this to work.
+  * The pounce is initiated by swinging at the intended pounce target while sneaking.
+  * The wearer must be on the ground in order to pounce.
+  * The current algorithm for this is not great and will be improved in the future with better raycasting or OBB's.
+
+```Java
+LivingEntity target = playerEntity.getEntityWorld().getClosestEntity(
+        AbilityHelper.getPotentialPounceTargets(playerEntity, 6.0f),
+        TargetPredicate.DEFAULT,
+        playerEntity,
+        playerEntity.getX(),
+        playerEntity.getY(),
+        playerEntity.getZ());
+if (target == null) return;
+// TODO Look into changing out brute force box to EntityDimensions#getBoxAt?
+if (mcdaCanTargetEntity(playerEntity, target)){
+    Vec3d vecHorTargetDist = new Vec3d((target.getX() - playerEntity.getX()),
+            (target.getY() - playerEntity.getY()),(target.getZ() - playerEntity.getZ()));
+    Vec3d vecVelHorTargetDist = vecHorTargetDist.normalize().multiply(vecHorTargetDist.horizontalLength()/6);
+    playerEntity.setVelocity(vecVelHorTargetDist.x + target.getVelocity().x, 0.8,
+            vecVelHorTargetDist.z + target.getVelocity().z);
+    // Thanks Apace!
+    playerEntity.velocityModified = true;
+    // Somehow make the player model move like the fox does?
+}
+```
+  ### Arctic High Ground
+
+  * Deal 1.2x damage.
+  * The wearer must be falling, in the air, and not holding onto a ladder.
+
+  ### Sweet Berry Speed
+
+  * Consuming sweet berries provides the user with "Speed I" status effect for 10 seconds.
+  * The status effect functions identically to vanilla Minecraft.
