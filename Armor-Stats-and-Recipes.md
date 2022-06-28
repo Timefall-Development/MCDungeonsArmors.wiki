@@ -2921,7 +2921,7 @@ Can be repaired with: Iron Plate
 |:--------------------:|:--------------------:|:--------------------:|
 | Helmet               | 3 (1)                | None                 |
 | Chestplate           | 6 (1)                | None                 |
-| Leggings             | 4 (1)                | None                 |
+| Leggings             | 5 (1)                | None                 |
 | Boots                | 3 (1)                | None                 |
 | Total                | 16 (4)               | None                 |
 
