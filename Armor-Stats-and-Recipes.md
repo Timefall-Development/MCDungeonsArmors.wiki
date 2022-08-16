@@ -234,7 +234,7 @@ AD := Attack Damage
 
 No Recipe
 
-Can alternatively be obtained by trading with Master Armorers.
+Can be obtained by trading with Master Armorers.
  * Master Armorers are the villagers with the blast furnace at their highest level.
  * It is possible for the armorer to have more than one piece for trade.
  * Undiscounted, each individual piece costs 64 emeralds.
