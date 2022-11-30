@@ -356,7 +356,7 @@ Can be repaired with: Netherite Scrap
 <details>
 <summary>Climbing Gear Boots Recipe Item List</summary>
 <ul>
-  <li>Gray Bolt of Fabric x4</li>
+  <li>Light Gray Bolt of Fabric x4</li>
   <li>White Bolt of Fabric x1</li>
   <li>Leather Boots x1</li>
 </ul>
@@ -369,7 +369,8 @@ Can be repaired with: Netherite Scrap
   <li>Gray Stained Glass Pane x2</li>
   <li>Green Bolt of Fabric x6</li>
   <li>Brown Bolt of Fabric x5</li>
-  <li>Gray Bolt of Fabric x9</li>
+  <li>Gray Bolt of Fabric x4</li>
+  <li>Light Gray Bolt of Fabric x5</li>
   <li>Blue Bolt of Fabric x5</li>
   <li>White Bolt of Fabric x1</li>
   <li>Leather Helmet x1</li>
