@@ -369,8 +369,8 @@ Can be repaired with: Netherite Scrap
   <li>Gray Stained Glass Pane x2</li>
   <li>Green Bolt of Fabric x6</li>
   <li>Brown Bolt of Fabric x5</li>
-  <li>Gray Bolt of Fabric x4</li>
-  <li>Light Gray Bolt of Fabric x5</li>
+  <li>Gray Bolt of Fabric x5</li>
+  <li>Light Gray Bolt of Fabric x4</li>
   <li>Blue Bolt of Fabric x5</li>
   <li>White Bolt of Fabric x1</li>
   <li>Leather Helmet x1</li>
