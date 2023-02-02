@@ -218,7 +218,7 @@ target.addStatusEffect(new StatusEffectInstance(titanStatusEffect, 60, 0));
   * Gain the "Luck" status effect. The status effect functions identically to vanilla Minecraft.
   * The Luck status effect gives the wearer +1 to their luck statistic.
   * Note that luck does not change loot tables but merely increases the likelihood of receiving a better average item whenever luck comes into play
-  * Luck comes into play when generating chest loot, fishing, in the event of looting, and in the event of fortune.
+  * Luck comes into play when generating chest loot, fishing, and somewhere else probably :).
 
 ---
 
