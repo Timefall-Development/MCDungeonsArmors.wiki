@@ -441,8 +441,8 @@ if (teleportationRand <= 0.1F) {
 
   ### Archer's Prowess
 
-  * Persistent Projectile Entities owned by the user receive a 1.5x damage multiplier.
-  * The most common PPE is an arrow, and that will be the primary use of this armor.
+  * Arrow Type Persistent Projectile Entities owned by the user receive a 1.5x damage multiplier. (Note: This does __not__ affect TridentEntites)
+  * The most common PPE is an arrow (but includes tipped arrows and spectral arrows), and that will be the primary use of this armor.
   * If for some reason, the entire set is not equipped when the arrow strikes its target, the arrow will deal normal damage.
 
 ---
